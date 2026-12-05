@@ -1,0 +1,1419 @@
+{
+  "schema": 1,
+  "project": "atlas-historico-fazenda-brasileira",
+  "projectId": "prj_cwc4513xPzp8ypaG0wW8UaNXinSx",
+  "auditDate": "2026-12-05",
+  "hashAlgorithm": "SHA-1 of raw bytes (Vercel uid)",
+  "deploymentCount": 12,
+  "uniqueFileCount": 38,
+  "recoveredCount": 8,
+  "missingCount": 30,
+  "retirementAllowed": false,
+  "limitations": [
+    "Vercel returned truncated base64 for 36 larger files. Other account returned 401.",
+    "Previous archive branch/commit 397246402f3e3efb194677ddc0de7a9b1aa0a82b not found in current repository.",
+    "No functional browser validation; localStorage and environment audit remain pending."
+  ],
+  "files": [
+    {
+      "uid": "c7e3eb7f04470ea5209ba095541022c4ee791694",
+      "locations": [
+        {
+          "deployment": "dpl_AnFtQLSg9xUG7TLVCPsryocLMd9w",
+          "path": "src/src/IPCA_Brasil_1994_2026.csv"
+        },
+        {
+          "deployment": "dpl_2BLoiQacnqwwqaeNuP6ceXfef2ct",
+          "path": "src/src/IPCA_Brasil_1994_2026.csv"
+        },
+        {
+          "deployment": "dpl_7hSrBm9c2E339ieBftMbxV2YMcJL",
+          "path": "src/IPCA_Brasil_1994_2026.csv"
+        },
+        {
+          "deployment": "dpl_FjyJxfSHiK2XRuvs6zRd6J2xnZ8e",
+          "path": "src/IPCA_Brasil_1994_2026.csv"
+        },
+        {
+          "deployment": "dpl_6NFQsYeQS8xQ7cxVLYiJj45Zwc68",
+          "path": "src/IPCA_Brasil_1994_2026.csv"
+        },
+        {
+          "deployment": "dpl_2sBqeDUMu3wewBTjUSpmUmQ4d4D9",
+          "path": "src/IPCA_Brasil_1994_2026.csv"
+        },
+        {
+          "deployment": "dpl_4PzaAWaN38b6zVxiQ5RMxGFCfLvD",
+          "path": "src/IPCA_Brasil_1994_2026.csv"
+        },
+        {
+          "deployment": "dpl_CKMcxDLibPiMX4HSkKHxqZBjj4qu",
+          "path": "src/IPCA_Brasil_1994_2026.csv"
+        },
+        {
+          "deployment": "dpl_AnaFeN7riY7wx8gXXHax1Ls4jKk2",
+          "path": "src/src/IPCA_Brasil_1994_2026.csv"
+        },
+        {
+          "deployment": "dpl_AZg6RiRUsXRkYiVPF7NYYPKL2VYG",
+          "path": "src/src/IPCA_Brasil_1994_2026.csv"
+        },
+        {
+          "deployment": "dpl_G36sySDfgiiNxNAn6XZ4coG28CCi",
+          "path": "src/IPCA_Brasil_1994_2026.csv"
+        }
+      ],
+      "status": "sha1_verified",
+      "size": 5325,
+      "source": "mesquita1991/atlas-historico-fazenda-brasileira@22d2623a5563d181a06e3ea00b2d56e84e5c02d3:IPCA_Brasil_1994_2026.csv",
+      "archivePath": "blobs/c7e3eb7f04470ea5209ba095541022c4ee791694"
+    },
+    {
+      "uid": "4bbb8b11a9f3244aaa6459ecd2a752fe776379fb",
+      "locations": [
+        {
+          "deployment": "dpl_AnFtQLSg9xUG7TLVCPsryocLMd9w",
+          "path": "src/src/atlas_dados.json"
+        },
+        {
+          "deployment": "dpl_2BLoiQacnqwwqaeNuP6ceXfef2ct",
+          "path": "src/src/atlas_dados.json"
+        },
+        {
+          "deployment": "dpl_7hSrBm9c2E339ieBftMbxV2YMcJL",
+          "path": "src/atlas_dados.json"
+        },
+        {
+          "deployment": "dpl_FjyJxfSHiK2XRuvs6zRd6J2xnZ8e",
+          "path": "src/atlas_dados.json"
+        },
+        {
+          "deployment": "dpl_6NFQsYeQS8xQ7cxVLYiJj45Zwc68",
+          "path": "src/atlas_dados.json"
+        },
+        {
+          "deployment": "dpl_2sBqeDUMu3wewBTjUSpmUmQ4d4D9",
+          "path": "src/atlas_dados.json"
+        },
+        {
+          "deployment": "dpl_4PzaAWaN38b6zVxiQ5RMxGFCfLvD",
+          "path": "src/atlas_dados.json"
+        },
+        {
+          "deployment": "dpl_CKMcxDLibPiMX4HSkKHxqZBjj4qu",
+          "path": "src/atlas_dados.json"
+        },
+        {
+          "deployment": "dpl_AnaFeN7riY7wx8gXXHax1Ls4jKk2",
+          "path": "src/src/atlas_dados.json"
+        },
+        {
+          "deployment": "dpl_AZg6RiRUsXRkYiVPF7NYYPKL2VYG",
+          "path": "src/src/atlas_dados.json"
+        },
+        {
+          "deployment": "dpl_G36sySDfgiiNxNAn6XZ4coG28CCi",
+          "path": "src/atlas_dados.json"
+        }
+      ],
+      "status": "sha1_verified",
+      "size": 128814,
+      "source": "JSON formatado exatamente como implantação inicial, a partir da base HTML preservada",
+      "archivePath": "blobs/4bbb8b11a9f3244aaa6459ecd2a752fe776379fb"
+    },
+    {
+      "uid": "70b8bd849252d75069e9c522132c894301371a3b",
+      "locations": [
+        {
+          "deployment": "dpl_AnFtQLSg9xUG7TLVCPsryocLMd9w",
+          "path": "src/src/cronologia.csv"
+        },
+        {
+          "deployment": "dpl_2BLoiQacnqwwqaeNuP6ceXfef2ct",
+          "path": "src/src/cronologia.csv"
+        },
+        {
+          "deployment": "dpl_7hSrBm9c2E339ieBftMbxV2YMcJL",
+          "path": "src/cronologia.csv"
+        },
+        {
+          "deployment": "dpl_FjyJxfSHiK2XRuvs6zRd6J2xnZ8e",
+          "path": "src/cronologia.csv"
+        },
+        {
+          "deployment": "dpl_6NFQsYeQS8xQ7cxVLYiJj45Zwc68",
+          "path": "src/cronologia.csv"
+        },
+        {
+          "deployment": "dpl_2sBqeDUMu3wewBTjUSpmUmQ4d4D9",
+          "path": "src/cronologia.csv"
+        },
+        {
+          "deployment": "dpl_4PzaAWaN38b6zVxiQ5RMxGFCfLvD",
+          "path": "src/cronologia.csv"
+        },
+        {
+          "deployment": "dpl_CKMcxDLibPiMX4HSkKHxqZBjj4qu",
+          "path": "src/cronologia.csv"
+        },
+        {
+          "deployment": "dpl_AnaFeN7riY7wx8gXXHax1Ls4jKk2",
+          "path": "src/src/cronologia.csv"
+        },
+        {
+          "deployment": "dpl_AZg6RiRUsXRkYiVPF7NYYPKL2VYG",
+          "path": "src/src/cronologia.csv"
+        },
+        {
+          "deployment": "dpl_G36sySDfgiiNxNAn6XZ4coG28CCi",
+          "path": "src/cronologia.csv"
+        }
+      ],
+      "status": "sha1_verified",
+      "size": 18268,
+      "source": "mesquita1991/atlas-historico-fazenda-brasileira@22d2623a5563d181a06e3ea00b2d56e84e5c02d3:cronologia.csv",
+      "archivePath": "blobs/70b8bd849252d75069e9c522132c894301371a3b"
+    },
+    {
+      "uid": "c7c88c0d74e179709bec65311072c81f934ea513",
+      "locations": [
+        {
+          "deployment": "dpl_AnFtQLSg9xUG7TLVCPsryocLMd9w",
+          "path": "src/src/index.html"
+        },
+        {
+          "deployment": "dpl_2BLoiQacnqwwqaeNuP6ceXfef2ct",
+          "path": "src/src/index.html"
+        }
+      ],
+      "status": "missing"
+    },
+    {
+      "uid": "6b761b9152a314c950fbc7cf5f49b9057f9d960d",
+      "locations": [
+        {
+          "deployment": "dpl_AnFtQLSg9xUG7TLVCPsryocLMd9w",
+          "path": "src/src/mneh.css"
+        },
+        {
+          "deployment": "dpl_2BLoiQacnqwwqaeNuP6ceXfef2ct",
+          "path": "src/src/mneh.css"
+        }
+      ],
+      "status": "missing"
+    },
+    {
+      "uid": "ed714fee0391ebbd055947178b5cfdabdacf27a9",
+      "locations": [
+        {
+          "deployment": "dpl_AnFtQLSg9xUG7TLVCPsryocLMd9w",
+          "path": "src/src/mneh.js"
+        },
+        {
+          "deployment": "dpl_2BLoiQacnqwwqaeNuP6ceXfef2ct",
+          "path": "src/src/mneh.js"
+        }
+      ],
+      "status": "missing"
+    },
+    {
+      "uid": "1edcf7dbc634f49819126f3ff011180ffa8e92f6",
+      "locations": [
+        {
+          "deployment": "dpl_AnFtQLSg9xUG7TLVCPsryocLMd9w",
+          "path": "src/src/relatorio.html"
+        },
+        {
+          "deployment": "dpl_2BLoiQacnqwwqaeNuP6ceXfef2ct",
+          "path": "src/src/relatorio.html"
+        },
+        {
+          "deployment": "dpl_7hSrBm9c2E339ieBftMbxV2YMcJL",
+          "path": "src/relatorio.html"
+        },
+        {
+          "deployment": "dpl_FjyJxfSHiK2XRuvs6zRd6J2xnZ8e",
+          "path": "src/relatorio.html"
+        },
+        {
+          "deployment": "dpl_6NFQsYeQS8xQ7cxVLYiJj45Zwc68",
+          "path": "src/relatorio.html"
+        },
+        {
+          "deployment": "dpl_2sBqeDUMu3wewBTjUSpmUmQ4d4D9",
+          "path": "src/relatorio.html"
+        },
+        {
+          "deployment": "dpl_4PzaAWaN38b6zVxiQ5RMxGFCfLvD",
+          "path": "src/relatorio.html"
+        },
+        {
+          "deployment": "dpl_CKMcxDLibPiMX4HSkKHxqZBjj4qu",
+          "path": "src/relatorio.html"
+        },
+        {
+          "deployment": "dpl_AnaFeN7riY7wx8gXXHax1Ls4jKk2",
+          "path": "src/src/relatorio.html"
+        },
+        {
+          "deployment": "dpl_AZg6RiRUsXRkYiVPF7NYYPKL2VYG",
+          "path": "src/src/relatorio.html"
+        },
+        {
+          "deployment": "dpl_G36sySDfgiiNxNAn6XZ4coG28CCi",
+          "path": "src/relatorio.html"
+        }
+      ],
+      "status": "sha1_verified",
+      "size": 47121,
+      "source": "Reprodução determinística do relatório HTML da implantação inicial, a partir da transcrição preservada",
+      "archivePath": "blobs/1edcf7dbc634f49819126f3ff011180ffa8e92f6"
+    },
+    {
+      "uid": "4b814e1e5f1d7408e8ea0c76333f25b28250fc3d",
+      "locations": [
+        {
+          "deployment": "dpl_AnFtQLSg9xUG7TLVCPsryocLMd9w",
+          "path": "src/src/series_nacionais.csv"
+        },
+        {
+          "deployment": "dpl_2BLoiQacnqwwqaeNuP6ceXfef2ct",
+          "path": "src/src/series_nacionais.csv"
+        },
+        {
+          "deployment": "dpl_7hSrBm9c2E339ieBftMbxV2YMcJL",
+          "path": "src/series_nacionais.csv"
+        },
+        {
+          "deployment": "dpl_FjyJxfSHiK2XRuvs6zRd6J2xnZ8e",
+          "path": "src/series_nacionais.csv"
+        },
+        {
+          "deployment": "dpl_6NFQsYeQS8xQ7cxVLYiJj45Zwc68",
+          "path": "src/series_nacionais.csv"
+        },
+        {
+          "deployment": "dpl_2sBqeDUMu3wewBTjUSpmUmQ4d4D9",
+          "path": "src/series_nacionais.csv"
+        },
+        {
+          "deployment": "dpl_4PzaAWaN38b6zVxiQ5RMxGFCfLvD",
+          "path": "src/series_nacionais.csv"
+        },
+        {
+          "deployment": "dpl_CKMcxDLibPiMX4HSkKHxqZBjj4qu",
+          "path": "src/series_nacionais.csv"
+        },
+        {
+          "deployment": "dpl_AnaFeN7riY7wx8gXXHax1Ls4jKk2",
+          "path": "src/src/series_nacionais.csv"
+        },
+        {
+          "deployment": "dpl_AZg6RiRUsXRkYiVPF7NYYPKL2VYG",
+          "path": "src/src/series_nacionais.csv"
+        },
+        {
+          "deployment": "dpl_G36sySDfgiiNxNAn6XZ4coG28CCi",
+          "path": "src/series_nacionais.csv"
+        }
+      ],
+      "status": "sha1_verified",
+      "size": 31338,
+      "source": "mesquita1991/atlas-historico-fazenda-brasileira@22d2623a5563d181a06e3ea00b2d56e84e5c02d3:series_nacionais_v1.csv",
+      "archivePath": "blobs/4b814e1e5f1d7408e8ea0c76333f25b28250fc3d"
+    },
+    {
+      "uid": "a7a7c6f8b21a87753074a2cbd6392c947a314434",
+      "locations": [
+        {
+          "deployment": "dpl_5p2GSZPkb61zRE3K7pf8VidBQZ59",
+          "path": "src/index.html"
+        }
+      ],
+      "status": "sha1_verified",
+      "size": 214,
+      "source": "Vercel dpl_5p2GSZPkb61zRE3K7pf8VidBQZ59: src/index.html (resposta integral)",
+      "archivePath": "blobs/a7a7c6f8b21a87753074a2cbd6392c947a314434"
+    },
+    {
+      "uid": "7c1fff583217261352991c08bdb995ecb2f33b27",
+      "locations": [
+        {
+          "deployment": "dpl_5p2GSZPkb61zRE3K7pf8VidBQZ59",
+          "path": "src/vercel.json"
+        }
+      ],
+      "status": "sha1_verified",
+      "size": 308,
+      "source": "Vercel dpl_5p2GSZPkb61zRE3K7pf8VidBQZ59: src/vercel.json (resposta integral)",
+      "archivePath": "blobs/7c1fff583217261352991c08bdb995ecb2f33b27"
+    },
+    {
+      "uid": "773f2945bca549c189ee1e3dc4a7648f1ebdd17d",
+      "locations": [
+        {
+          "deployment": "dpl_7hSrBm9c2E339ieBftMbxV2YMcJL",
+          "path": "src/index.html"
+        }
+      ],
+      "status": "missing"
+    },
+    {
+      "uid": "5b2e61519267e9fc63796b80dab80ad23514d6af",
+      "locations": [
+        {
+          "deployment": "dpl_7hSrBm9c2E339ieBftMbxV2YMcJL",
+          "path": "src/mneh-engine.js"
+        },
+        {
+          "deployment": "dpl_FjyJxfSHiK2XRuvs6zRd6J2xnZ8e",
+          "path": "src/mneh-engine.js"
+        },
+        {
+          "deployment": "dpl_6NFQsYeQS8xQ7cxVLYiJj45Zwc68",
+          "path": "src/mneh-engine.js"
+        },
+        {
+          "deployment": "dpl_2sBqeDUMu3wewBTjUSpmUmQ4d4D9",
+          "path": "src/mneh-engine.js"
+        },
+        {
+          "deployment": "dpl_4PzaAWaN38b6zVxiQ5RMxGFCfLvD",
+          "path": "src/mneh-engine.js"
+        },
+        {
+          "deployment": "dpl_CKMcxDLibPiMX4HSkKHxqZBjj4qu",
+          "path": "src/mneh-engine.js"
+        },
+        {
+          "deployment": "dpl_AnaFeN7riY7wx8gXXHax1Ls4jKk2",
+          "path": "src/src/mneh-engine.js"
+        },
+        {
+          "deployment": "dpl_AZg6RiRUsXRkYiVPF7NYYPKL2VYG",
+          "path": "src/src/mneh-engine.js"
+        }
+      ],
+      "status": "missing"
+    },
+    {
+      "uid": "f1a3d87db3f724927cf0e79c3d154200a60a3f79",
+      "locations": [
+        {
+          "deployment": "dpl_7hSrBm9c2E339ieBftMbxV2YMcJL",
+          "path": "src/mneh.html"
+        },
+        {
+          "deployment": "dpl_FjyJxfSHiK2XRuvs6zRd6J2xnZ8e",
+          "path": "src/mneh.html"
+        },
+        {
+          "deployment": "dpl_6NFQsYeQS8xQ7cxVLYiJj45Zwc68",
+          "path": "src/mneh.html"
+        },
+        {
+          "deployment": "dpl_2sBqeDUMu3wewBTjUSpmUmQ4d4D9",
+          "path": "src/mneh.html"
+        },
+        {
+          "deployment": "dpl_4PzaAWaN38b6zVxiQ5RMxGFCfLvD",
+          "path": "src/mneh.html"
+        }
+      ],
+      "status": "missing"
+    },
+    {
+      "uid": "00ee369b718ec4cbd35d39f5d5e64a4f852e5a8c",
+      "locations": [
+        {
+          "deployment": "dpl_7hSrBm9c2E339ieBftMbxV2YMcJL",
+          "path": "src/mneh2-engine.js"
+        },
+        {
+          "deployment": "dpl_FjyJxfSHiK2XRuvs6zRd6J2xnZ8e",
+          "path": "src/mneh2-engine.js"
+        },
+        {
+          "deployment": "dpl_6NFQsYeQS8xQ7cxVLYiJj45Zwc68",
+          "path": "src/mneh2-engine.js"
+        },
+        {
+          "deployment": "dpl_2sBqeDUMu3wewBTjUSpmUmQ4d4D9",
+          "path": "src/mneh2-engine.js"
+        },
+        {
+          "deployment": "dpl_4PzaAWaN38b6zVxiQ5RMxGFCfLvD",
+          "path": "src/mneh2-engine.js"
+        }
+      ],
+      "status": "missing"
+    },
+    {
+      "uid": "7e03e9063b4fa461e1fdb3273be56604c302e594",
+      "locations": [
+        {
+          "deployment": "dpl_7hSrBm9c2E339ieBftMbxV2YMcJL",
+          "path": "src/mneh2.html"
+        },
+        {
+          "deployment": "dpl_FjyJxfSHiK2XRuvs6zRd6J2xnZ8e",
+          "path": "src/mneh2.html"
+        },
+        {
+          "deployment": "dpl_6NFQsYeQS8xQ7cxVLYiJj45Zwc68",
+          "path": "src/mneh2.html"
+        },
+        {
+          "deployment": "dpl_2sBqeDUMu3wewBTjUSpmUmQ4d4D9",
+          "path": "src/mneh2.html"
+        }
+      ],
+      "status": "missing"
+    },
+    {
+      "uid": "4e9f97a34b75c284438341df9c1a7fa9b91f7804",
+      "locations": [
+        {
+          "deployment": "dpl_7hSrBm9c2E339ieBftMbxV2YMcJL",
+          "path": "src/mneh3-v3.0.0.csv"
+        },
+        {
+          "deployment": "dpl_FjyJxfSHiK2XRuvs6zRd6J2xnZ8e",
+          "path": "src/mneh3-v3.0.0.csv"
+        },
+        {
+          "deployment": "dpl_6NFQsYeQS8xQ7cxVLYiJj45Zwc68",
+          "path": "src/mneh3-v3.0.0.csv"
+        },
+        {
+          "deployment": "dpl_2sBqeDUMu3wewBTjUSpmUmQ4d4D9",
+          "path": "src/mneh3-v3.0.0.csv"
+        }
+      ],
+      "status": "missing"
+    },
+    {
+      "uid": "66de4bd35e19256b240d6f99e5f33a8e766b4faf",
+      "locations": [
+        {
+          "deployment": "dpl_7hSrBm9c2E339ieBftMbxV2YMcJL",
+          "path": "src/mneh3-v3.0.0.json"
+        },
+        {
+          "deployment": "dpl_FjyJxfSHiK2XRuvs6zRd6J2xnZ8e",
+          "path": "src/mneh3-v3.0.0.json"
+        },
+        {
+          "deployment": "dpl_6NFQsYeQS8xQ7cxVLYiJj45Zwc68",
+          "path": "src/mneh3-v3.0.0.json"
+        },
+        {
+          "deployment": "dpl_2sBqeDUMu3wewBTjUSpmUmQ4d4D9",
+          "path": "src/mneh3-v3.0.0.json"
+        }
+      ],
+      "status": "missing"
+    },
+    {
+      "uid": "abe8098f39176825d41f2db024349e3474a3f88d",
+      "locations": [
+        {
+          "deployment": "dpl_7hSrBm9c2E339ieBftMbxV2YMcJL",
+          "path": "src/mneh3-v3.1.0.csv"
+        },
+        {
+          "deployment": "dpl_FjyJxfSHiK2XRuvs6zRd6J2xnZ8e",
+          "path": "src/mneh3-v3.1.0.csv"
+        },
+        {
+          "deployment": "dpl_6NFQsYeQS8xQ7cxVLYiJj45Zwc68",
+          "path": "src/mneh3-v3.1.0.csv"
+        }
+      ],
+      "status": "missing"
+    },
+    {
+      "uid": "b99a61a12f52ee7b624d7f1a8f1821ca0ff877be",
+      "locations": [
+        {
+          "deployment": "dpl_7hSrBm9c2E339ieBftMbxV2YMcJL",
+          "path": "src/mneh3-v3.1.0.json"
+        },
+        {
+          "deployment": "dpl_FjyJxfSHiK2XRuvs6zRd6J2xnZ8e",
+          "path": "src/mneh3-v3.1.0.json"
+        },
+        {
+          "deployment": "dpl_6NFQsYeQS8xQ7cxVLYiJj45Zwc68",
+          "path": "src/mneh3-v3.1.0.json"
+        }
+      ],
+      "status": "missing"
+    },
+    {
+      "uid": "9cf32185f867cfbf2e692263db50811150bb32b4",
+      "locations": [
+        {
+          "deployment": "dpl_7hSrBm9c2E339ieBftMbxV2YMcJL",
+          "path": "src/mneh3-v3.2.0.csv"
+        },
+        {
+          "deployment": "dpl_FjyJxfSHiK2XRuvs6zRd6J2xnZ8e",
+          "path": "src/mneh3-v3.2.0.csv"
+        }
+      ],
+      "status": "missing"
+    },
+    {
+      "uid": "913b93d30e8036633acb592cf58afefaca7771b7",
+      "locations": [
+        {
+          "deployment": "dpl_7hSrBm9c2E339ieBftMbxV2YMcJL",
+          "path": "src/mneh3-v3.2.0.json"
+        },
+        {
+          "deployment": "dpl_FjyJxfSHiK2XRuvs6zRd6J2xnZ8e",
+          "path": "src/mneh3-v3.2.0.json"
+        }
+      ],
+      "status": "missing"
+    },
+    {
+      "uid": "ed02bdd195d50e0a1d84dc159fe03c755b3f71f5",
+      "locations": [
+        {
+          "deployment": "dpl_7hSrBm9c2E339ieBftMbxV2YMcJL",
+          "path": "src/mneh3-v3.3.0.csv"
+        }
+      ],
+      "status": "missing"
+    },
+    {
+      "uid": "3fde337cddb85e9ba794079d42655558a7cb179c",
+      "locations": [
+        {
+          "deployment": "dpl_7hSrBm9c2E339ieBftMbxV2YMcJL",
+          "path": "src/mneh3-v3.3.0.json"
+        }
+      ],
+      "status": "missing"
+    },
+    {
+      "uid": "8216128611f8b98d1a8e41e650d1bcc3da968423",
+      "locations": [
+        {
+          "deployment": "dpl_7hSrBm9c2E339ieBftMbxV2YMcJL",
+          "path": "src/mneh3.html"
+        },
+        {
+          "deployment": "dpl_FjyJxfSHiK2XRuvs6zRd6J2xnZ8e",
+          "path": "src/mneh3.html"
+        },
+        {
+          "deployment": "dpl_6NFQsYeQS8xQ7cxVLYiJj45Zwc68",
+          "path": "src/mneh3.html"
+        }
+      ],
+      "status": "missing"
+    },
+    {
+      "uid": "f31943ca6257703bccd24237e020a9f544bf53dc",
+      "locations": [
+        {
+          "deployment": "dpl_7hSrBm9c2E339ieBftMbxV2YMcJL",
+          "path": "src/mneh31.html"
+        },
+        {
+          "deployment": "dpl_FjyJxfSHiK2XRuvs6zRd6J2xnZ8e",
+          "path": "src/mneh31.html"
+        }
+      ],
+      "status": "missing"
+    },
+    {
+      "uid": "57d2f851e7c252f10092b1cd4fc3511ab1a094ac",
+      "locations": [
+        {
+          "deployment": "dpl_7hSrBm9c2E339ieBftMbxV2YMcJL",
+          "path": "src/mneh32.html"
+        }
+      ],
+      "status": "missing"
+    },
+    {
+      "uid": "09be917ab36e84f607e182673109c53145c254b0",
+      "locations": [
+        {
+          "deployment": "dpl_7hSrBm9c2E339ieBftMbxV2YMcJL",
+          "path": "src/mneh33.html"
+        }
+      ],
+      "status": "missing"
+    },
+    {
+      "uid": "7b587f984564e8d731575f1d1a13343895ae0d83",
+      "locations": [
+        {
+          "deployment": "dpl_FjyJxfSHiK2XRuvs6zRd6J2xnZ8e",
+          "path": "src/index.html"
+        }
+      ],
+      "status": "missing"
+    },
+    {
+      "uid": "1fe77032b31bed78f19f4cee29b1194af23ae565",
+      "locations": [
+        {
+          "deployment": "dpl_FjyJxfSHiK2XRuvs6zRd6J2xnZ8e",
+          "path": "src/mneh32.html"
+        }
+      ],
+      "status": "missing"
+    },
+    {
+      "uid": "018e329de2749c31f93190f3ef8053438841a0b1",
+      "locations": [
+        {
+          "deployment": "dpl_6NFQsYeQS8xQ7cxVLYiJj45Zwc68",
+          "path": "src/index.html"
+        }
+      ],
+      "status": "missing"
+    },
+    {
+      "uid": "5ee05cea09bb32f501dc47fa9634c07f53e0c4a8",
+      "locations": [
+        {
+          "deployment": "dpl_6NFQsYeQS8xQ7cxVLYiJj45Zwc68",
+          "path": "src/mneh31.html"
+        }
+      ],
+      "status": "missing"
+    },
+    {
+      "uid": "d8b97afb78e0219a2ee1a222d624cf4513356b4e",
+      "locations": [
+        {
+          "deployment": "dpl_2sBqeDUMu3wewBTjUSpmUmQ4d4D9",
+          "path": "src/index.html"
+        }
+      ],
+      "status": "missing"
+    },
+    {
+      "uid": "e878f8da5e4544171d2b578a894c2155f9de1b1b",
+      "locations": [
+        {
+          "deployment": "dpl_2sBqeDUMu3wewBTjUSpmUmQ4d4D9",
+          "path": "src/mneh3.html"
+        }
+      ],
+      "status": "missing"
+    },
+    {
+      "uid": "e65d12c2da07902a19ff808458b029189fc04f8b",
+      "locations": [
+        {
+          "deployment": "dpl_4PzaAWaN38b6zVxiQ5RMxGFCfLvD",
+          "path": "src/index.html"
+        }
+      ],
+      "status": "missing"
+    },
+    {
+      "uid": "e31a7d3147a87ca5c2a6a2d54e0b20c72fcfdba1",
+      "locations": [
+        {
+          "deployment": "dpl_4PzaAWaN38b6zVxiQ5RMxGFCfLvD",
+          "path": "src/mneh2.html"
+        }
+      ],
+      "status": "missing"
+    },
+    {
+      "uid": "0a07a63b1a25f22a520feffd7fc3fbef57a6abf3",
+      "locations": [
+        {
+          "deployment": "dpl_CKMcxDLibPiMX4HSkKHxqZBjj4qu",
+          "path": "src/index.html"
+        },
+        {
+          "deployment": "dpl_AnaFeN7riY7wx8gXXHax1Ls4jKk2",
+          "path": "src/src/index.html"
+        },
+        {
+          "deployment": "dpl_AZg6RiRUsXRkYiVPF7NYYPKL2VYG",
+          "path": "src/src/index.html"
+        }
+      ],
+      "status": "missing"
+    },
+    {
+      "uid": "881d1aedf259b262b88109051b826dfe8f937bdb",
+      "locations": [
+        {
+          "deployment": "dpl_CKMcxDLibPiMX4HSkKHxqZBjj4qu",
+          "path": "src/mneh.html"
+        },
+        {
+          "deployment": "dpl_AnaFeN7riY7wx8gXXHax1Ls4jKk2",
+          "path": "src/src/mneh.html"
+        },
+        {
+          "deployment": "dpl_AZg6RiRUsXRkYiVPF7NYYPKL2VYG",
+          "path": "src/src/mneh.html"
+        }
+      ],
+      "status": "missing"
+    },
+    {
+      "uid": "3e54e7092114dd1f32a981af428c5fd4a272f92e",
+      "locations": [
+        {
+          "deployment": "dpl_G36sySDfgiiNxNAn6XZ4coG28CCi",
+          "path": "src/index.html"
+        }
+      ],
+      "status": "sha1_verified",
+      "size": 117716,
+      "source": "Reprodução determinística da publicação inicial usando index_v1_original.html",
+      "archivePath": "blobs/3e54e7092114dd1f32a981af428c5fd4a272f92e"
+    }
+  ],
+  "deployments": [
+    {
+      "id": "dpl_AnFtQLSg9xUG7TLVCPsryocLMd9w",
+      "files": [
+        {
+          "path": "src/src/IPCA_Brasil_1994_2026.csv",
+          "uid": "c7e3eb7f04470ea5209ba095541022c4ee791694"
+        },
+        {
+          "path": "src/src/atlas_dados.json",
+          "uid": "4bbb8b11a9f3244aaa6459ecd2a752fe776379fb"
+        },
+        {
+          "path": "src/src/cronologia.csv",
+          "uid": "70b8bd849252d75069e9c522132c894301371a3b"
+        },
+        {
+          "path": "src/src/index.html",
+          "uid": "c7c88c0d74e179709bec65311072c81f934ea513"
+        },
+        {
+          "path": "src/src/mneh.css",
+          "uid": "6b761b9152a314c950fbc7cf5f49b9057f9d960d"
+        },
+        {
+          "path": "src/src/mneh.js",
+          "uid": "ed714fee0391ebbd055947178b5cfdabdacf27a9"
+        },
+        {
+          "path": "src/src/relatorio.html",
+          "uid": "1edcf7dbc634f49819126f3ff011180ffa8e92f6"
+        },
+        {
+          "path": "src/src/series_nacionais.csv",
+          "uid": "4b814e1e5f1d7408e8ea0c76333f25b28250fc3d"
+        }
+      ]
+    },
+    {
+      "id": "dpl_2BLoiQacnqwwqaeNuP6ceXfef2ct",
+      "files": [
+        {
+          "path": "src/src/IPCA_Brasil_1994_2026.csv",
+          "uid": "c7e3eb7f04470ea5209ba095541022c4ee791694"
+        },
+        {
+          "path": "src/src/atlas_dados.json",
+          "uid": "4bbb8b11a9f3244aaa6459ecd2a752fe776379fb"
+        },
+        {
+          "path": "src/src/cronologia.csv",
+          "uid": "70b8bd849252d75069e9c522132c894301371a3b"
+        },
+        {
+          "path": "src/src/index.html",
+          "uid": "c7c88c0d74e179709bec65311072c81f934ea513"
+        },
+        {
+          "path": "src/src/mneh.css",
+          "uid": "6b761b9152a314c950fbc7cf5f49b9057f9d960d"
+        },
+        {
+          "path": "src/src/mneh.js",
+          "uid": "ed714fee0391ebbd055947178b5cfdabdacf27a9"
+        },
+        {
+          "path": "src/src/relatorio.html",
+          "uid": "1edcf7dbc634f49819126f3ff011180ffa8e92f6"
+        },
+        {
+          "path": "src/src/series_nacionais.csv",
+          "uid": "4b814e1e5f1d7408e8ea0c76333f25b28250fc3d"
+        }
+      ]
+    },
+    {
+      "id": "dpl_5p2GSZPkb61zRE3K7pf8VidBQZ59",
+      "files": [
+        {
+          "path": "src/index.html",
+          "uid": "a7a7c6f8b21a87753074a2cbd6392c947a314434"
+        },
+        {
+          "path": "src/vercel.json",
+          "uid": "7c1fff583217261352991c08bdb995ecb2f33b27"
+        }
+      ]
+    },
+    {
+      "id": "dpl_7hSrBm9c2E339ieBftMbxV2YMcJL",
+      "files": [
+        {
+          "path": "src/IPCA_Brasil_1994_2026.csv",
+          "uid": "c7e3eb7f04470ea5209ba095541022c4ee791694"
+        },
+        {
+          "path": "src/atlas_dados.json",
+          "uid": "4bbb8b11a9f3244aaa6459ecd2a752fe776379fb"
+        },
+        {
+          "path": "src/cronologia.csv",
+          "uid": "70b8bd849252d75069e9c522132c894301371a3b"
+        },
+        {
+          "path": "src/index.html",
+          "uid": "773f2945bca549c189ee1e3dc4a7648f1ebdd17d"
+        },
+        {
+          "path": "src/mneh-engine.js",
+          "uid": "5b2e61519267e9fc63796b80dab80ad23514d6af"
+        },
+        {
+          "path": "src/mneh.html",
+          "uid": "f1a3d87db3f724927cf0e79c3d154200a60a3f79"
+        },
+        {
+          "path": "src/mneh2-engine.js",
+          "uid": "00ee369b718ec4cbd35d39f5d5e64a4f852e5a8c"
+        },
+        {
+          "path": "src/mneh2.html",
+          "uid": "7e03e9063b4fa461e1fdb3273be56604c302e594"
+        },
+        {
+          "path": "src/mneh3-v3.0.0.csv",
+          "uid": "4e9f97a34b75c284438341df9c1a7fa9b91f7804"
+        },
+        {
+          "path": "src/mneh3-v3.0.0.json",
+          "uid": "66de4bd35e19256b240d6f99e5f33a8e766b4faf"
+        },
+        {
+          "path": "src/mneh3-v3.1.0.csv",
+          "uid": "abe8098f39176825d41f2db024349e3474a3f88d"
+        },
+        {
+          "path": "src/mneh3-v3.1.0.json",
+          "uid": "b99a61a12f52ee7b624d7f1a8f1821ca0ff877be"
+        },
+        {
+          "path": "src/mneh3-v3.2.0.csv",
+          "uid": "9cf32185f867cfbf2e692263db50811150bb32b4"
+        },
+        {
+          "path": "src/mneh3-v3.2.0.json",
+          "uid": "913b93d30e8036633acb592cf58afefaca7771b7"
+        },
+        {
+          "path": "src/mneh3-v3.3.0.csv",
+          "uid": "ed02bdd195d50e0a1d84dc159fe03c755b3f71f5"
+        },
+        {
+          "path": "src/mneh3-v3.3.0.json",
+          "uid": "3fde337cddb85e9ba794079d42655558a7cb179c"
+        },
+        {
+          "path": "src/mneh3.html",
+          "uid": "8216128611f8b98d1a8e41e650d1bcc3da968423"
+        },
+        {
+          "path": "src/mneh31.html",
+          "uid": "f31943ca6257703bccd24237e020a9f544bf53dc"
+        },
+        {
+          "path": "src/mneh32.html",
+          "uid": "57d2f851e7c252f10092b1cd4fc3511ab1a094ac"
+        },
+        {
+          "path": "src/mneh33.html",
+          "uid": "09be917ab36e84f607e182673109c53145c254b0"
+        },
+        {
+          "path": "src/relatorio.html",
+          "uid": "1edcf7dbc634f49819126f3ff011180ffa8e92f6"
+        },
+        {
+          "path": "src/series_nacionais.csv",
+          "uid": "4b814e1e5f1d7408e8ea0c76333f25b28250fc3d"
+        }
+      ]
+    },
+    {
+      "id": "dpl_FjyJxfSHiK2XRuvs6zRd6J2xnZ8e",
+      "files": [
+        {
+          "path": "src/IPCA_Brasil_1994_2026.csv",
+          "uid": "c7e3eb7f04470ea5209ba095541022c4ee791694"
+        },
+        {
+          "path": "src/atlas_dados.json",
+          "uid": "4bbb8b11a9f3244aaa6459ecd2a752fe776379fb"
+        },
+        {
+          "path": "src/cronologia.csv",
+          "uid": "70b8bd849252d75069e9c522132c894301371a3b"
+        },
+        {
+          "path": "src/index.html",
+          "uid": "7b587f984564e8d731575f1d1a13343895ae0d83"
+        },
+        {
+          "path": "src/mneh-engine.js",
+          "uid": "5b2e61519267e9fc63796b80dab80ad23514d6af"
+        },
+        {
+          "path": "src/mneh.html",
+          "uid": "f1a3d87db3f724927cf0e79c3d154200a60a3f79"
+        },
+        {
+          "path": "src/mneh2-engine.js",
+          "uid": "00ee369b718ec4cbd35d39f5d5e64a4f852e5a8c"
+        },
+        {
+          "path": "src/mneh2.html",
+          "uid": "7e03e9063b4fa461e1fdb3273be56604c302e594"
+        },
+        {
+          "path": "src/mneh3-v3.0.0.csv",
+          "uid": "4e9f97a34b75c284438341df9c1a7fa9b91f7804"
+        },
+        {
+          "path": "src/mneh3-v3.0.0.json",
+          "uid": "66de4bd35e19256b240d6f99e5f33a8e766b4faf"
+        },
+        {
+          "path": "src/mneh3-v3.1.0.csv",
+          "uid": "abe8098f39176825d41f2db024349e3474a3f88d"
+        },
+        {
+          "path": "src/mneh3-v3.1.0.json",
+          "uid": "b99a61a12f52ee7b624d7f1a8f1821ca0ff877be"
+        },
+        {
+          "path": "src/mneh3-v3.2.0.csv",
+          "uid": "9cf32185f867cfbf2e692263db50811150bb32b4"
+        },
+        {
+          "path": "src/mneh3-v3.2.0.json",
+          "uid": "913b93d30e8036633acb592cf58afefaca7771b7"
+        },
+        {
+          "path": "src/mneh3.html",
+          "uid": "8216128611f8b98d1a8e41e650d1bcc3da968423"
+        },
+        {
+          "path": "src/mneh31.html",
+          "uid": "f31943ca6257703bccd24237e020a9f544bf53dc"
+        },
+        {
+          "path": "src/mneh32.html",
+          "uid": "1fe77032b31bed78f19f4cee29b1194af23ae565"
+        },
+        {
+          "path": "src/relatorio.html",
+          "uid": "1edcf7dbc634f49819126f3ff011180ffa8e92f6"
+        },
+        {
+          "path": "src/series_nacionais.csv",
+          "uid": "4b814e1e5f1d7408e8ea0c76333f25b28250fc3d"
+        }
+      ]
+    },
+    {
+      "id": "dpl_6NFQsYeQS8xQ7cxVLYiJj45Zwc68",
+      "files": [
+        {
+          "path": "src/IPCA_Brasil_1994_2026.csv",
+          "uid": "c7e3eb7f04470ea5209ba095541022c4ee791694"
+        },
+        {
+          "path": "src/atlas_dados.json",
+          "uid": "4bbb8b11a9f3244aaa6459ecd2a752fe776379fb"
+        },
+        {
+          "path": "src/cronologia.csv",
+          "uid": "70b8bd849252d75069e9c522132c894301371a3b"
+        },
+        {
+          "path": "src/index.html",
+          "uid": "018e329de2749c31f93190f3ef8053438841a0b1"
+        },
+        {
+          "path": "src/mneh-engine.js",
+          "uid": "5b2e61519267e9fc63796b80dab80ad23514d6af"
+        },
+        {
+          "path": "src/mneh.html",
+          "uid": "f1a3d87db3f724927cf0e79c3d154200a60a3f79"
+        },
+        {
+          "path": "src/mneh2-engine.js",
+          "uid": "00ee369b718ec4cbd35d39f5d5e64a4f852e5a8c"
+        },
+        {
+          "path": "src/mneh2.html",
+          "uid": "7e03e9063b4fa461e1fdb3273be56604c302e594"
+        },
+        {
+          "path": "src/mneh3-v3.0.0.csv",
+          "uid": "4e9f97a34b75c284438341df9c1a7fa9b91f7804"
+        },
+        {
+          "path": "src/mneh3-v3.0.0.json",
+          "uid": "66de4bd35e19256b240d6f99e5f33a8e766b4faf"
+        },
+        {
+          "path": "src/mneh3-v3.1.0.csv",
+          "uid": "abe8098f39176825d41f2db024349e3474a3f88d"
+        },
+        {
+          "path": "src/mneh3-v3.1.0.json",
+          "uid": "b99a61a12f52ee7b624d7f1a8f1821ca0ff877be"
+        },
+        {
+          "path": "src/mneh3.html",
+          "uid": "8216128611f8b98d1a8e41e650d1bcc3da968423"
+        },
+        {
+          "path": "src/mneh31.html",
+          "uid": "5ee05cea09bb32f501dc47fa9634c07f53e0c4a8"
+        },
+        {
+          "path": "src/relatorio.html",
+          "uid": "1edcf7dbc634f49819126f3ff011180ffa8e92f6"
+        },
+        {
+          "path": "src/series_nacionais.csv",
+          "uid": "4b814e1e5f1d7408e8ea0c76333f25b28250fc3d"
+        }
+      ]
+    },
+    {
+      "id": "dpl_2sBqeDUMu3wewBTjUSpmUmQ4d4D9",
+      "files": [
+        {
+          "path": "src/IPCA_Brasil_1994_2026.csv",
+          "uid": "c7e3eb7f04470ea5209ba095541022c4ee791694"
+        },
+        {
+          "path": "src/atlas_dados.json",
+          "uid": "4bbb8b11a9f3244aaa6459ecd2a752fe776379fb"
+        },
+        {
+          "path": "src/cronologia.csv",
+          "uid": "70b8bd849252d75069e9c522132c894301371a3b"
+        },
+        {
+          "path": "src/index.html",
+          "uid": "d8b97afb78e0219a2ee1a222d624cf4513356b4e"
+        },
+        {
+          "path": "src/mneh-engine.js",
+          "uid": "5b2e61519267e9fc63796b80dab80ad23514d6af"
+        },
+        {
+          "path": "src/mneh.html",
+          "uid": "f1a3d87db3f724927cf0e79c3d154200a60a3f79"
+        },
+        {
+          "path": "src/mneh2-engine.js",
+          "uid": "00ee369b718ec4cbd35d39f5d5e64a4f852e5a8c"
+        },
+        {
+          "path": "src/mneh2.html",
+          "uid": "7e03e9063b4fa461e1fdb3273be56604c302e594"
+        },
+        {
+          "path": "src/mneh3-v3.0.0.csv",
+          "uid": "4e9f97a34b75c284438341df9c1a7fa9b91f7804"
+        },
+        {
+          "path": "src/mneh3-v3.0.0.json",
+          "uid": "66de4bd35e19256b240d6f99e5f33a8e766b4faf"
+        },
+        {
+          "path": "src/mneh3.html",
+          "uid": "e878f8da5e4544171d2b578a894c2155f9de1b1b"
+        },
+        {
+          "path": "src/relatorio.html",
+          "uid": "1edcf7dbc634f49819126f3ff011180ffa8e92f6"
+        },
+        {
+          "path": "src/series_nacionais.csv",
+          "uid": "4b814e1e5f1d7408e8ea0c76333f25b28250fc3d"
+        }
+      ]
+    },
+    {
+      "id": "dpl_4PzaAWaN38b6zVxiQ5RMxGFCfLvD",
+      "files": [
+        {
+          "path": "src/IPCA_Brasil_1994_2026.csv",
+          "uid": "c7e3eb7f04470ea5209ba095541022c4ee791694"
+        },
+        {
+          "path": "src/atlas_dados.json",
+          "uid": "4bbb8b11a9f3244aaa6459ecd2a752fe776379fb"
+        },
+        {
+          "path": "src/cronologia.csv",
+          "uid": "70b8bd849252d75069e9c522132c894301371a3b"
+        },
+        {
+          "path": "src/index.html",
+          "uid": "e65d12c2da07902a19ff808458b029189fc04f8b"
+        },
+        {
+          "path": "src/mneh-engine.js",
+          "uid": "5b2e61519267e9fc63796b80dab80ad23514d6af"
+        },
+        {
+          "path": "src/mneh.html",
+          "uid": "f1a3d87db3f724927cf0e79c3d154200a60a3f79"
+        },
+        {
+          "path": "src/mneh2-engine.js",
+          "uid": "00ee369b718ec4cbd35d39f5d5e64a4f852e5a8c"
+        },
+        {
+          "path": "src/mneh2.html",
+          "uid": "e31a7d3147a87ca5c2a6a2d54e0b20c72fcfdba1"
+        },
+        {
+          "path": "src/relatorio.html",
+          "uid": "1edcf7dbc634f49819126f3ff011180ffa8e92f6"
+        },
+        {
+          "path": "src/series_nacionais.csv",
+          "uid": "4b814e1e5f1d7408e8ea0c76333f25b28250fc3d"
+        }
+      ]
+    },
+    {
+      "id": "dpl_CKMcxDLibPiMX4HSkKHxqZBjj4qu",
+      "files": [
+        {
+          "path": "src/IPCA_Brasil_1994_2026.csv",
+          "uid": "c7e3eb7f04470ea5209ba095541022c4ee791694"
+        },
+        {
+          "path": "src/atlas_dados.json",
+          "uid": "4bbb8b11a9f3244aaa6459ecd2a752fe776379fb"
+        },
+        {
+          "path": "src/cronologia.csv",
+          "uid": "70b8bd849252d75069e9c522132c894301371a3b"
+        },
+        {
+          "path": "src/index.html",
+          "uid": "0a07a63b1a25f22a520feffd7fc3fbef57a6abf3"
+        },
+        {
+          "path": "src/mneh-engine.js",
+          "uid": "5b2e61519267e9fc63796b80dab80ad23514d6af"
+        },
+        {
+          "path": "src/mneh.html",
+          "uid": "881d1aedf259b262b88109051b826dfe8f937bdb"
+        },
+        {
+          "path": "src/relatorio.html",
+          "uid": "1edcf7dbc634f49819126f3ff011180ffa8e92f6"
+        },
+        {
+          "path": "src/series_nacionais.csv",
+          "uid": "4b814e1e5f1d7408e8ea0c76333f25b28250fc3d"
+        }
+      ]
+    },
+    {
+      "id": "dpl_AnaFeN7riY7wx8gXXHax1Ls4jKk2",
+      "files": [
+        {
+          "path": "src/src/IPCA_Brasil_1994_2026.csv",
+          "uid": "c7e3eb7f04470ea5209ba095541022c4ee791694"
+        },
+        {
+          "path": "src/src/atlas_dados.json",
+          "uid": "4bbb8b11a9f3244aaa6459ecd2a752fe776379fb"
+        },
+        {
+          "path": "src/src/cronologia.csv",
+          "uid": "70b8bd849252d75069e9c522132c894301371a3b"
+        },
+        {
+          "path": "src/src/index.html",
+          "uid": "0a07a63b1a25f22a520feffd7fc3fbef57a6abf3"
+        },
+        {
+          "path": "src/src/mneh-engine.js",
+          "uid": "5b2e61519267e9fc63796b80dab80ad23514d6af"
+        },
+        {
+          "path": "src/src/mneh.html",
+          "uid": "881d1aedf259b262b88109051b826dfe8f937bdb"
+        },
+        {
+          "path": "src/src/relatorio.html",
+          "uid": "1edcf7dbc634f49819126f3ff011180ffa8e92f6"
+        },
+        {
+          "path": "src/src/series_nacionais.csv",
+          "uid": "4b814e1e5f1d7408e8ea0c76333f25b28250fc3d"
+        }
+      ]
+    },
+    {
+      "id": "dpl_AZg6RiRUsXRkYiVPF7NYYPKL2VYG",
+      "files": [
+        {
+          "path": "src/src/IPCA_Brasil_1994_2026.csv",
+          "uid": "c7e3eb7f04470ea5209ba095541022c4ee791694"
+        },
+        {
+          "path": "src/src/atlas_dados.json",
+          "uid": "4bbb8b11a9f3244aaa6459ecd2a752fe776379fb"
+        },
+        {
+          "path": "src/src/cronologia.csv",
+          "uid": "70b8bd849252d75069e9c522132c894301371a3b"
+        },
+        {
+          "path": "src/src/index.html",
+          "uid": "0a07a63b1a25f22a520feffd7fc3fbef57a6abf3"
+        },
+        {
+          "path": "src/src/mneh-engine.js",
+          "uid": "5b2e61519267e9fc63796b80dab80ad23514d6af"
+        },
+        {
+          "path": "src/src/mneh.html",
+          "uid": "881d1aedf259b262b88109051b826dfe8f937bdb"
+        },
+        {
+          "path": "src/src/relatorio.html",
+          "uid": "1edcf7dbc634f49819126f3ff011180ffa8e92f6"
+        },
+        {
+          "path": "src/src/series_nacionais.csv",
+          "uid": "4b814e1e5f1d7408e8ea0c76333f25b28250fc3d"
+        }
+      ]
+    },
+    {
+      "id": "dpl_G36sySDfgiiNxNAn6XZ4coG28CCi",
+      "files": [
+        {
+          "path": "src/IPCA_Brasil_1994_2026.csv",
+          "uid": "c7e3eb7f04470ea5209ba095541022c4ee791694"
+        },
+        {
+          "path": "src/atlas_dados.json",
+          "uid": "4bbb8b11a9f3244aaa6459ecd2a752fe776379fb"
+        },
+        {
+          "path": "src/cronologia.csv",
+          "uid": "70b8bd849252d75069e9c522132c894301371a3b"
+        },
+        {
+          "path": "src/index.html",
+          "uid": "3e54e7092114dd1f32a981af428c5fd4a272f92e"
+        },
+        {
+          "path": "src/relatorio.html",
+          "uid": "1edcf7dbc634f49819126f3ff011180ffa8e92f6"
+        },
+        {
+          "path": "src/series_nacionais.csv",
+          "uid": "4b814e1e5f1d7408e8ea0c76333f25b28250fc3d"
+        }
+      ]
+    }
+  ],
+  "candidateChecks": [
+    {
+      "source": "mesquita1991/atlas-historico-fazenda-brasileira@22d2623a5563d181a06e3ea00b2d56e84e5c02d3:index_v1_original.html",
+      "sha1": "ec42f8992d464ba3d665e424947b07d0fc208852",
+      "size": 117588,
+      "match": false
+    },
+    {
+      "source": "mesquita1991/atlas-historico-fazenda-brasileira@22d2623a5563d181a06e3ea00b2d56e84e5c02d3:relatorio.html",
+      "sha1": "6ec6f9f0e82449add9cbd2004f19b294b4accbfb",
+      "size": 47052,
+      "match": false
+    },
+    {
+      "source": "mesquita1991/atlas-historico-fazenda-brasileira@22d2623a5563d181a06e3ea00b2d56e84e5c02d3:cronologia.csv",
+      "sha1": "70b8bd849252d75069e9c522132c894301371a3b",
+      "size": 18268,
+      "match": true
+    },
+    {
+      "source": "mesquita1991/atlas-historico-fazenda-brasileira@22d2623a5563d181a06e3ea00b2d56e84e5c02d3:series_nacionais_v1.csv",
+      "sha1": "4b814e1e5f1d7408e8ea0c76333f25b28250fc3d",
+      "size": 31338,
+      "match": true
+    },
+    {
+      "source": "mesquita1991/atlas-historico-fazenda-brasileira@22d2623a5563d181a06e3ea00b2d56e84e5c02d3:IPCA_Brasil_1994_2026.csv",
+      "sha1": "c7e3eb7f04470ea5209ba095541022c4ee791694",
+      "size": 5325,
+      "match": true
+    },
+    {
+      "source": "Vercel dpl_5p2GSZPkb61zRE3K7pf8VidBQZ59: src/index.html (resposta integral)",
+      "sha1": "a7a7c6f8b21a87753074a2cbd6392c947a314434",
+      "size": 214,
+      "match": true
+    },
+    {
+      "source": "Vercel dpl_5p2GSZPkb61zRE3K7pf8VidBQZ59: src/vercel.json (resposta integral)",
+      "sha1": "7c1fff583217261352991c08bdb995ecb2f33b27",
+      "size": 308,
+      "match": true
+    },
+    {
+      "source": "Reprodução determinística da publicação inicial usando index_v1_original.html",
+      "sha1": "3e54e7092114dd1f32a981af428c5fd4a272f92e",
+      "size": 117716,
+      "match": true
+    },
+    {
+      "source": "JSON formatado exatamente como implantação inicial, a partir da base HTML preservada",
+      "sha1": "4bbb8b11a9f3244aaa6459ecd2a752fe776379fb",
+      "size": 128814,
+      "match": true
+    },
+    {
+      "source": "Reprodução determinística do relatório HTML da implantação inicial, a partir da transcrição preservada",
+      "sha1": "1edcf7dbc634f49819126f3ff011180ffa8e92f6",
+      "size": 47121,
+      "match": true
+    }
+  ]
+}
