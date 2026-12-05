@@ -1,0 +1,1096 @@
+{
+  "schema": 1,
+  "checkedAt": "2026-12-05",
+  "method": "Read entire files as base64 via GitHub; decode bytes; calculate SHA-1 with self-test abc; compare to original Vercel UID",
+  "originalArchiveCommit": "0ca255605835fabbba1fb9e1a475972d26ff0da8",
+  "historicalArchiveCommit": "397246402f3e3efb194677ddc0de7a9b1aa0a82b",
+  "verifiedHistorical": 22,
+  "verifiedOriginal": 8,
+  "overlap": 5,
+  "uniqueTotal": 38,
+  "verifiedUnique": 25,
+  "missingUnique": 13,
+  "uniqueBytes": 1338276,
+  "deployments": [
+    {
+      "id": "dpl_AnFtQLSg9xUG7TLVCPsryocLMd9w",
+      "required": 8,
+      "recoverable": false
+    },
+    {
+      "id": "dpl_2BLoiQacnqwwqaeNuP6ceXfef2ct",
+      "required": 8,
+      "recoverable": false
+    },
+    {
+      "id": "dpl_5p2GSZPkb61zRE3K7pf8VidBQZ59",
+      "required": 2,
+      "recoverable": true
+    },
+    {
+      "id": "dpl_7hSrBm9c2E339ieBftMbxV2YMcJL",
+      "required": 22,
+      "recoverable": true
+    },
+    {
+      "id": "dpl_FjyJxfSHiK2XRuvs6zRd6J2xnZ8e",
+      "required": 19,
+      "recoverable": false
+    },
+    {
+      "id": "dpl_6NFQsYeQS8xQ7cxVLYiJj45Zwc68",
+      "required": 16,
+      "recoverable": false
+    },
+    {
+      "id": "dpl_2sBqeDUMu3wewBTjUSpmUmQ4d4D9",
+      "required": 13,
+      "recoverable": false
+    },
+    {
+      "id": "dpl_4PzaAWaN38b6zVxiQ5RMxGFCfLvD",
+      "required": 10,
+      "recoverable": false
+    },
+    {
+      "id": "dpl_CKMcxDLibPiMX4HSkKHxqZBjj4qu",
+      "required": 8,
+      "recoverable": false
+    },
+    {
+      "id": "dpl_AnaFeN7riY7wx8gXXHax1Ls4jKk2",
+      "required": 8,
+      "recoverable": false
+    },
+    {
+      "id": "dpl_AZg6RiRUsXRkYiVPF7NYYPKL2VYG",
+      "required": 8,
+      "recoverable": false
+    },
+    {
+      "id": "dpl_G36sySDfgiiNxNAn6XZ4coG28CCi",
+      "required": 6,
+      "recoverable": true
+    }
+  ],
+  "retirementAllowed": false,
+  "limitations": [
+    "13 original blobs still missing; no complete functional browser validation; no production alteration.",
+    "Historical files were verified from their existing repository; not duplicated into the Atlas repository."
+  ],
+  "files": [
+    {
+      "uid": "c7e3eb7f04470ea5209ba095541022c4ee791694",
+      "status": "sha1_verified",
+      "copies": [
+        {
+          "repository": "mesquita1991/atlas-historico-fazenda-brasileira",
+          "commit": "0ca255605835fabbba1fb9e1a475972d26ff0da8",
+          "path": "migration/atlas-vercel-20261205/blobs/c7e3eb7f04470ea5209ba095541022c4ee791694",
+          "size": 5325,
+          "sha1": "c7e3eb7f04470ea5209ba095541022c4ee791694"
+        },
+        {
+          "repository": "mesquita1991/observatorio-fiscal-brasil",
+          "commit": "397246402f3e3efb194677ddc0de7a9b1aa0a82b",
+          "path": "site/IPCA_Brasil_1994_2026.csv",
+          "size": 5325,
+          "sha1": "c7e3eb7f04470ea5209ba095541022c4ee791694"
+        }
+      ],
+      "locations": [
+        {
+          "deployment": "dpl_AnFtQLSg9xUG7TLVCPsryocLMd9w",
+          "path": "src/src/IPCA_Brasil_1994_2026.csv"
+        },
+        {
+          "deployment": "dpl_2BLoiQacnqwwqaeNuP6ceXfef2ct",
+          "path": "src/src/IPCA_Brasil_1994_2026.csv"
+        },
+        {
+          "deployment": "dpl_7hSrBm9c2E339ieBftMbxV2YMcJL",
+          "path": "src/IPCA_Brasil_1994_2026.csv"
+        },
+        {
+          "deployment": "dpl_FjyJxfSHiK2XRuvs6zRd6J2xnZ8e",
+          "path": "src/IPCA_Brasil_1994_2026.csv"
+        },
+        {
+          "deployment": "dpl_6NFQsYeQS8xQ7cxVLYiJj45Zwc68",
+          "path": "src/IPCA_Brasil_1994_2026.csv"
+        },
+        {
+          "deployment": "dpl_2sBqeDUMu3wewBTjUSpmUmQ4d4D9",
+          "path": "src/IPCA_Brasil_1994_2026.csv"
+        },
+        {
+          "deployment": "dpl_4PzaAWaN38b6zVxiQ5RMxGFCfLvD",
+          "path": "src/IPCA_Brasil_1994_2026.csv"
+        },
+        {
+          "deployment": "dpl_CKMcxDLibPiMX4HSkKHxqZBjj4qu",
+          "path": "src/IPCA_Brasil_1994_2026.csv"
+        },
+        {
+          "deployment": "dpl_AnaFeN7riY7wx8gXXHax1Ls4jKk2",
+          "path": "src/src/IPCA_Brasil_1994_2026.csv"
+        },
+        {
+          "deployment": "dpl_AZg6RiRUsXRkYiVPF7NYYPKL2VYG",
+          "path": "src/src/IPCA_Brasil_1994_2026.csv"
+        },
+        {
+          "deployment": "dpl_G36sySDfgiiNxNAn6XZ4coG28CCi",
+          "path": "src/IPCA_Brasil_1994_2026.csv"
+        }
+      ]
+    },
+    {
+      "uid": "4bbb8b11a9f3244aaa6459ecd2a752fe776379fb",
+      "status": "sha1_verified",
+      "copies": [
+        {
+          "repository": "mesquita1991/atlas-historico-fazenda-brasileira",
+          "commit": "0ca255605835fabbba1fb9e1a475972d26ff0da8",
+          "path": "migration/atlas-vercel-20261205/blobs/4bbb8b11a9f3244aaa6459ecd2a752fe776379fb",
+          "size": 128814,
+          "sha1": "4bbb8b11a9f3244aaa6459ecd2a752fe776379fb"
+        },
+        {
+          "repository": "mesquita1991/observatorio-fiscal-brasil",
+          "commit": "397246402f3e3efb194677ddc0de7a9b1aa0a82b",
+          "path": "site/atlas_dados.json",
+          "size": 128814,
+          "sha1": "4bbb8b11a9f3244aaa6459ecd2a752fe776379fb"
+        }
+      ],
+      "locations": [
+        {
+          "deployment": "dpl_AnFtQLSg9xUG7TLVCPsryocLMd9w",
+          "path": "src/src/atlas_dados.json"
+        },
+        {
+          "deployment": "dpl_2BLoiQacnqwwqaeNuP6ceXfef2ct",
+          "path": "src/src/atlas_dados.json"
+        },
+        {
+          "deployment": "dpl_7hSrBm9c2E339ieBftMbxV2YMcJL",
+          "path": "src/atlas_dados.json"
+        },
+        {
+          "deployment": "dpl_FjyJxfSHiK2XRuvs6zRd6J2xnZ8e",
+          "path": "src/atlas_dados.json"
+        },
+        {
+          "deployment": "dpl_6NFQsYeQS8xQ7cxVLYiJj45Zwc68",
+          "path": "src/atlas_dados.json"
+        },
+        {
+          "deployment": "dpl_2sBqeDUMu3wewBTjUSpmUmQ4d4D9",
+          "path": "src/atlas_dados.json"
+        },
+        {
+          "deployment": "dpl_4PzaAWaN38b6zVxiQ5RMxGFCfLvD",
+          "path": "src/atlas_dados.json"
+        },
+        {
+          "deployment": "dpl_CKMcxDLibPiMX4HSkKHxqZBjj4qu",
+          "path": "src/atlas_dados.json"
+        },
+        {
+          "deployment": "dpl_AnaFeN7riY7wx8gXXHax1Ls4jKk2",
+          "path": "src/src/atlas_dados.json"
+        },
+        {
+          "deployment": "dpl_AZg6RiRUsXRkYiVPF7NYYPKL2VYG",
+          "path": "src/src/atlas_dados.json"
+        },
+        {
+          "deployment": "dpl_G36sySDfgiiNxNAn6XZ4coG28CCi",
+          "path": "src/atlas_dados.json"
+        }
+      ]
+    },
+    {
+      "uid": "70b8bd849252d75069e9c522132c894301371a3b",
+      "status": "sha1_verified",
+      "copies": [
+        {
+          "repository": "mesquita1991/atlas-historico-fazenda-brasileira",
+          "commit": "0ca255605835fabbba1fb9e1a475972d26ff0da8",
+          "path": "migration/atlas-vercel-20261205/blobs/70b8bd849252d75069e9c522132c894301371a3b",
+          "size": 18268,
+          "sha1": "70b8bd849252d75069e9c522132c894301371a3b"
+        },
+        {
+          "repository": "mesquita1991/observatorio-fiscal-brasil",
+          "commit": "397246402f3e3efb194677ddc0de7a9b1aa0a82b",
+          "path": "site/cronologia.csv",
+          "size": 18268,
+          "sha1": "70b8bd849252d75069e9c522132c894301371a3b"
+        }
+      ],
+      "locations": [
+        {
+          "deployment": "dpl_AnFtQLSg9xUG7TLVCPsryocLMd9w",
+          "path": "src/src/cronologia.csv"
+        },
+        {
+          "deployment": "dpl_2BLoiQacnqwwqaeNuP6ceXfef2ct",
+          "path": "src/src/cronologia.csv"
+        },
+        {
+          "deployment": "dpl_7hSrBm9c2E339ieBftMbxV2YMcJL",
+          "path": "src/cronologia.csv"
+        },
+        {
+          "deployment": "dpl_FjyJxfSHiK2XRuvs6zRd6J2xnZ8e",
+          "path": "src/cronologia.csv"
+        },
+        {
+          "deployment": "dpl_6NFQsYeQS8xQ7cxVLYiJj45Zwc68",
+          "path": "src/cronologia.csv"
+        },
+        {
+          "deployment": "dpl_2sBqeDUMu3wewBTjUSpmUmQ4d4D9",
+          "path": "src/cronologia.csv"
+        },
+        {
+          "deployment": "dpl_4PzaAWaN38b6zVxiQ5RMxGFCfLvD",
+          "path": "src/cronologia.csv"
+        },
+        {
+          "deployment": "dpl_CKMcxDLibPiMX4HSkKHxqZBjj4qu",
+          "path": "src/cronologia.csv"
+        },
+        {
+          "deployment": "dpl_AnaFeN7riY7wx8gXXHax1Ls4jKk2",
+          "path": "src/src/cronologia.csv"
+        },
+        {
+          "deployment": "dpl_AZg6RiRUsXRkYiVPF7NYYPKL2VYG",
+          "path": "src/src/cronologia.csv"
+        },
+        {
+          "deployment": "dpl_G36sySDfgiiNxNAn6XZ4coG28CCi",
+          "path": "src/cronologia.csv"
+        }
+      ]
+    },
+    {
+      "uid": "c7c88c0d74e179709bec65311072c81f934ea513",
+      "status": "missing",
+      "copies": [],
+      "locations": [
+        {
+          "deployment": "dpl_AnFtQLSg9xUG7TLVCPsryocLMd9w",
+          "path": "src/src/index.html"
+        },
+        {
+          "deployment": "dpl_2BLoiQacnqwwqaeNuP6ceXfef2ct",
+          "path": "src/src/index.html"
+        }
+      ]
+    },
+    {
+      "uid": "6b761b9152a314c950fbc7cf5f49b9057f9d960d",
+      "status": "missing",
+      "copies": [],
+      "locations": [
+        {
+          "deployment": "dpl_AnFtQLSg9xUG7TLVCPsryocLMd9w",
+          "path": "src/src/mneh.css"
+        },
+        {
+          "deployment": "dpl_2BLoiQacnqwwqaeNuP6ceXfef2ct",
+          "path": "src/src/mneh.css"
+        }
+      ]
+    },
+    {
+      "uid": "ed714fee0391ebbd055947178b5cfdabdacf27a9",
+      "status": "missing",
+      "copies": [],
+      "locations": [
+        {
+          "deployment": "dpl_AnFtQLSg9xUG7TLVCPsryocLMd9w",
+          "path": "src/src/mneh.js"
+        },
+        {
+          "deployment": "dpl_2BLoiQacnqwwqaeNuP6ceXfef2ct",
+          "path": "src/src/mneh.js"
+        }
+      ]
+    },
+    {
+      "uid": "1edcf7dbc634f49819126f3ff011180ffa8e92f6",
+      "status": "sha1_verified",
+      "copies": [
+        {
+          "repository": "mesquita1991/atlas-historico-fazenda-brasileira",
+          "commit": "0ca255605835fabbba1fb9e1a475972d26ff0da8",
+          "path": "migration/atlas-vercel-20261205/blobs/1edcf7dbc634f49819126f3ff011180ffa8e92f6",
+          "size": 47121,
+          "sha1": "1edcf7dbc634f49819126f3ff011180ffa8e92f6"
+        },
+        {
+          "repository": "mesquita1991/observatorio-fiscal-brasil",
+          "commit": "397246402f3e3efb194677ddc0de7a9b1aa0a82b",
+          "path": "site/relatorio.html",
+          "size": 47121,
+          "sha1": "1edcf7dbc634f49819126f3ff011180ffa8e92f6"
+        }
+      ],
+      "locations": [
+        {
+          "deployment": "dpl_AnFtQLSg9xUG7TLVCPsryocLMd9w",
+          "path": "src/src/relatorio.html"
+        },
+        {
+          "deployment": "dpl_2BLoiQacnqwwqaeNuP6ceXfef2ct",
+          "path": "src/src/relatorio.html"
+        },
+        {
+          "deployment": "dpl_7hSrBm9c2E339ieBftMbxV2YMcJL",
+          "path": "src/relatorio.html"
+        },
+        {
+          "deployment": "dpl_FjyJxfSHiK2XRuvs6zRd6J2xnZ8e",
+          "path": "src/relatorio.html"
+        },
+        {
+          "deployment": "dpl_6NFQsYeQS8xQ7cxVLYiJj45Zwc68",
+          "path": "src/relatorio.html"
+        },
+        {
+          "deployment": "dpl_2sBqeDUMu3wewBTjUSpmUmQ4d4D9",
+          "path": "src/relatorio.html"
+        },
+        {
+          "deployment": "dpl_4PzaAWaN38b6zVxiQ5RMxGFCfLvD",
+          "path": "src/relatorio.html"
+        },
+        {
+          "deployment": "dpl_CKMcxDLibPiMX4HSkKHxqZBjj4qu",
+          "path": "src/relatorio.html"
+        },
+        {
+          "deployment": "dpl_AnaFeN7riY7wx8gXXHax1Ls4jKk2",
+          "path": "src/src/relatorio.html"
+        },
+        {
+          "deployment": "dpl_AZg6RiRUsXRkYiVPF7NYYPKL2VYG",
+          "path": "src/src/relatorio.html"
+        },
+        {
+          "deployment": "dpl_G36sySDfgiiNxNAn6XZ4coG28CCi",
+          "path": "src/relatorio.html"
+        }
+      ]
+    },
+    {
+      "uid": "4b814e1e5f1d7408e8ea0c76333f25b28250fc3d",
+      "status": "sha1_verified",
+      "copies": [
+        {
+          "repository": "mesquita1991/atlas-historico-fazenda-brasileira",
+          "commit": "0ca255605835fabbba1fb9e1a475972d26ff0da8",
+          "path": "migration/atlas-vercel-20261205/blobs/4b814e1e5f1d7408e8ea0c76333f25b28250fc3d",
+          "size": 31338,
+          "sha1": "4b814e1e5f1d7408e8ea0c76333f25b28250fc3d"
+        },
+        {
+          "repository": "mesquita1991/observatorio-fiscal-brasil",
+          "commit": "397246402f3e3efb194677ddc0de7a9b1aa0a82b",
+          "path": "site/series_nacionais.csv",
+          "size": 31338,
+          "sha1": "4b814e1e5f1d7408e8ea0c76333f25b28250fc3d"
+        }
+      ],
+      "locations": [
+        {
+          "deployment": "dpl_AnFtQLSg9xUG7TLVCPsryocLMd9w",
+          "path": "src/src/series_nacionais.csv"
+        },
+        {
+          "deployment": "dpl_2BLoiQacnqwwqaeNuP6ceXfef2ct",
+          "path": "src/src/series_nacionais.csv"
+        },
+        {
+          "deployment": "dpl_7hSrBm9c2E339ieBftMbxV2YMcJL",
+          "path": "src/series_nacionais.csv"
+        },
+        {
+          "deployment": "dpl_FjyJxfSHiK2XRuvs6zRd6J2xnZ8e",
+          "path": "src/series_nacionais.csv"
+        },
+        {
+          "deployment": "dpl_6NFQsYeQS8xQ7cxVLYiJj45Zwc68",
+          "path": "src/series_nacionais.csv"
+        },
+        {
+          "deployment": "dpl_2sBqeDUMu3wewBTjUSpmUmQ4d4D9",
+          "path": "src/series_nacionais.csv"
+        },
+        {
+          "deployment": "dpl_4PzaAWaN38b6zVxiQ5RMxGFCfLvD",
+          "path": "src/series_nacionais.csv"
+        },
+        {
+          "deployment": "dpl_CKMcxDLibPiMX4HSkKHxqZBjj4qu",
+          "path": "src/series_nacionais.csv"
+        },
+        {
+          "deployment": "dpl_AnaFeN7riY7wx8gXXHax1Ls4jKk2",
+          "path": "src/src/series_nacionais.csv"
+        },
+        {
+          "deployment": "dpl_AZg6RiRUsXRkYiVPF7NYYPKL2VYG",
+          "path": "src/src/series_nacionais.csv"
+        },
+        {
+          "deployment": "dpl_G36sySDfgiiNxNAn6XZ4coG28CCi",
+          "path": "src/series_nacionais.csv"
+        }
+      ]
+    },
+    {
+      "uid": "a7a7c6f8b21a87753074a2cbd6392c947a314434",
+      "status": "sha1_verified",
+      "copies": [
+        {
+          "repository": "mesquita1991/atlas-historico-fazenda-brasileira",
+          "commit": "0ca255605835fabbba1fb9e1a475972d26ff0da8",
+          "path": "migration/atlas-vercel-20261205/blobs/a7a7c6f8b21a87753074a2cbd6392c947a314434",
+          "size": 214,
+          "sha1": "a7a7c6f8b21a87753074a2cbd6392c947a314434"
+        }
+      ],
+      "locations": [
+        {
+          "deployment": "dpl_5p2GSZPkb61zRE3K7pf8VidBQZ59",
+          "path": "src/index.html"
+        }
+      ]
+    },
+    {
+      "uid": "7c1fff583217261352991c08bdb995ecb2f33b27",
+      "status": "sha1_verified",
+      "copies": [
+        {
+          "repository": "mesquita1991/atlas-historico-fazenda-brasileira",
+          "commit": "0ca255605835fabbba1fb9e1a475972d26ff0da8",
+          "path": "migration/atlas-vercel-20261205/blobs/7c1fff583217261352991c08bdb995ecb2f33b27",
+          "size": 308,
+          "sha1": "7c1fff583217261352991c08bdb995ecb2f33b27"
+        }
+      ],
+      "locations": [
+        {
+          "deployment": "dpl_5p2GSZPkb61zRE3K7pf8VidBQZ59",
+          "path": "src/vercel.json"
+        }
+      ]
+    },
+    {
+      "uid": "773f2945bca549c189ee1e3dc4a7648f1ebdd17d",
+      "status": "sha1_verified",
+      "copies": [
+        {
+          "repository": "mesquita1991/observatorio-fiscal-brasil",
+          "commit": "397246402f3e3efb194677ddc0de7a9b1aa0a82b",
+          "path": "site/index.html",
+          "size": 117930,
+          "sha1": "773f2945bca549c189ee1e3dc4a7648f1ebdd17d"
+        }
+      ],
+      "locations": [
+        {
+          "deployment": "dpl_7hSrBm9c2E339ieBftMbxV2YMcJL",
+          "path": "src/index.html"
+        }
+      ]
+    },
+    {
+      "uid": "5b2e61519267e9fc63796b80dab80ad23514d6af",
+      "status": "sha1_verified",
+      "copies": [
+        {
+          "repository": "mesquita1991/observatorio-fiscal-brasil",
+          "commit": "397246402f3e3efb194677ddc0de7a9b1aa0a82b",
+          "path": "site/mneh-engine.js",
+          "size": 5113,
+          "sha1": "5b2e61519267e9fc63796b80dab80ad23514d6af"
+        }
+      ],
+      "locations": [
+        {
+          "deployment": "dpl_7hSrBm9c2E339ieBftMbxV2YMcJL",
+          "path": "src/mneh-engine.js"
+        },
+        {
+          "deployment": "dpl_FjyJxfSHiK2XRuvs6zRd6J2xnZ8e",
+          "path": "src/mneh-engine.js"
+        },
+        {
+          "deployment": "dpl_6NFQsYeQS8xQ7cxVLYiJj45Zwc68",
+          "path": "src/mneh-engine.js"
+        },
+        {
+          "deployment": "dpl_2sBqeDUMu3wewBTjUSpmUmQ4d4D9",
+          "path": "src/mneh-engine.js"
+        },
+        {
+          "deployment": "dpl_4PzaAWaN38b6zVxiQ5RMxGFCfLvD",
+          "path": "src/mneh-engine.js"
+        },
+        {
+          "deployment": "dpl_CKMcxDLibPiMX4HSkKHxqZBjj4qu",
+          "path": "src/mneh-engine.js"
+        },
+        {
+          "deployment": "dpl_AnaFeN7riY7wx8gXXHax1Ls4jKk2",
+          "path": "src/src/mneh-engine.js"
+        },
+        {
+          "deployment": "dpl_AZg6RiRUsXRkYiVPF7NYYPKL2VYG",
+          "path": "src/src/mneh-engine.js"
+        }
+      ]
+    },
+    {
+      "uid": "f1a3d87db3f724927cf0e79c3d154200a60a3f79",
+      "status": "sha1_verified",
+      "copies": [
+        {
+          "repository": "mesquita1991/observatorio-fiscal-brasil",
+          "commit": "397246402f3e3efb194677ddc0de7a9b1aa0a82b",
+          "path": "site/mneh.html",
+          "size": 14644,
+          "sha1": "f1a3d87db3f724927cf0e79c3d154200a60a3f79"
+        }
+      ],
+      "locations": [
+        {
+          "deployment": "dpl_7hSrBm9c2E339ieBftMbxV2YMcJL",
+          "path": "src/mneh.html"
+        },
+        {
+          "deployment": "dpl_FjyJxfSHiK2XRuvs6zRd6J2xnZ8e",
+          "path": "src/mneh.html"
+        },
+        {
+          "deployment": "dpl_6NFQsYeQS8xQ7cxVLYiJj45Zwc68",
+          "path": "src/mneh.html"
+        },
+        {
+          "deployment": "dpl_2sBqeDUMu3wewBTjUSpmUmQ4d4D9",
+          "path": "src/mneh.html"
+        },
+        {
+          "deployment": "dpl_4PzaAWaN38b6zVxiQ5RMxGFCfLvD",
+          "path": "src/mneh.html"
+        }
+      ]
+    },
+    {
+      "uid": "00ee369b718ec4cbd35d39f5d5e64a4f852e5a8c",
+      "status": "sha1_verified",
+      "copies": [
+        {
+          "repository": "mesquita1991/observatorio-fiscal-brasil",
+          "commit": "397246402f3e3efb194677ddc0de7a9b1aa0a82b",
+          "path": "site/mneh2-engine.js",
+          "size": 6406,
+          "sha1": "00ee369b718ec4cbd35d39f5d5e64a4f852e5a8c"
+        }
+      ],
+      "locations": [
+        {
+          "deployment": "dpl_7hSrBm9c2E339ieBftMbxV2YMcJL",
+          "path": "src/mneh2-engine.js"
+        },
+        {
+          "deployment": "dpl_FjyJxfSHiK2XRuvs6zRd6J2xnZ8e",
+          "path": "src/mneh2-engine.js"
+        },
+        {
+          "deployment": "dpl_6NFQsYeQS8xQ7cxVLYiJj45Zwc68",
+          "path": "src/mneh2-engine.js"
+        },
+        {
+          "deployment": "dpl_2sBqeDUMu3wewBTjUSpmUmQ4d4D9",
+          "path": "src/mneh2-engine.js"
+        },
+        {
+          "deployment": "dpl_4PzaAWaN38b6zVxiQ5RMxGFCfLvD",
+          "path": "src/mneh2-engine.js"
+        }
+      ]
+    },
+    {
+      "uid": "7e03e9063b4fa461e1fdb3273be56604c302e594",
+      "status": "sha1_verified",
+      "copies": [
+        {
+          "repository": "mesquita1991/observatorio-fiscal-brasil",
+          "commit": "397246402f3e3efb194677ddc0de7a9b1aa0a82b",
+          "path": "site/mneh2.html",
+          "size": 12572,
+          "sha1": "7e03e9063b4fa461e1fdb3273be56604c302e594"
+        }
+      ],
+      "locations": [
+        {
+          "deployment": "dpl_7hSrBm9c2E339ieBftMbxV2YMcJL",
+          "path": "src/mneh2.html"
+        },
+        {
+          "deployment": "dpl_FjyJxfSHiK2XRuvs6zRd6J2xnZ8e",
+          "path": "src/mneh2.html"
+        },
+        {
+          "deployment": "dpl_6NFQsYeQS8xQ7cxVLYiJj45Zwc68",
+          "path": "src/mneh2.html"
+        },
+        {
+          "deployment": "dpl_2sBqeDUMu3wewBTjUSpmUmQ4d4D9",
+          "path": "src/mneh2.html"
+        }
+      ]
+    },
+    {
+      "uid": "4e9f97a34b75c284438341df9c1a7fa9b91f7804",
+      "status": "sha1_verified",
+      "copies": [
+        {
+          "repository": "mesquita1991/observatorio-fiscal-brasil",
+          "commit": "397246402f3e3efb194677ddc0de7a9b1aa0a82b",
+          "path": "site/mneh3-v3.0.0.csv",
+          "size": 42508,
+          "sha1": "4e9f97a34b75c284438341df9c1a7fa9b91f7804"
+        }
+      ],
+      "locations": [
+        {
+          "deployment": "dpl_7hSrBm9c2E339ieBftMbxV2YMcJL",
+          "path": "src/mneh3-v3.0.0.csv"
+        },
+        {
+          "deployment": "dpl_FjyJxfSHiK2XRuvs6zRd6J2xnZ8e",
+          "path": "src/mneh3-v3.0.0.csv"
+        },
+        {
+          "deployment": "dpl_6NFQsYeQS8xQ7cxVLYiJj45Zwc68",
+          "path": "src/mneh3-v3.0.0.csv"
+        },
+        {
+          "deployment": "dpl_2sBqeDUMu3wewBTjUSpmUmQ4d4D9",
+          "path": "src/mneh3-v3.0.0.csv"
+        }
+      ]
+    },
+    {
+      "uid": "66de4bd35e19256b240d6f99e5f33a8e766b4faf",
+      "status": "sha1_verified",
+      "copies": [
+        {
+          "repository": "mesquita1991/observatorio-fiscal-brasil",
+          "commit": "397246402f3e3efb194677ddc0de7a9b1aa0a82b",
+          "path": "site/mneh3-v3.0.0.json",
+          "size": 107793,
+          "sha1": "66de4bd35e19256b240d6f99e5f33a8e766b4faf"
+        }
+      ],
+      "locations": [
+        {
+          "deployment": "dpl_7hSrBm9c2E339ieBftMbxV2YMcJL",
+          "path": "src/mneh3-v3.0.0.json"
+        },
+        {
+          "deployment": "dpl_FjyJxfSHiK2XRuvs6zRd6J2xnZ8e",
+          "path": "src/mneh3-v3.0.0.json"
+        },
+        {
+          "deployment": "dpl_6NFQsYeQS8xQ7cxVLYiJj45Zwc68",
+          "path": "src/mneh3-v3.0.0.json"
+        },
+        {
+          "deployment": "dpl_2sBqeDUMu3wewBTjUSpmUmQ4d4D9",
+          "path": "src/mneh3-v3.0.0.json"
+        }
+      ]
+    },
+    {
+      "uid": "abe8098f39176825d41f2db024349e3474a3f88d",
+      "status": "sha1_verified",
+      "copies": [
+        {
+          "repository": "mesquita1991/observatorio-fiscal-brasil",
+          "commit": "397246402f3e3efb194677ddc0de7a9b1aa0a82b",
+          "path": "site/mneh3-v3.1.0.csv",
+          "size": 48259,
+          "sha1": "abe8098f39176825d41f2db024349e3474a3f88d"
+        }
+      ],
+      "locations": [
+        {
+          "deployment": "dpl_7hSrBm9c2E339ieBftMbxV2YMcJL",
+          "path": "src/mneh3-v3.1.0.csv"
+        },
+        {
+          "deployment": "dpl_FjyJxfSHiK2XRuvs6zRd6J2xnZ8e",
+          "path": "src/mneh3-v3.1.0.csv"
+        },
+        {
+          "deployment": "dpl_6NFQsYeQS8xQ7cxVLYiJj45Zwc68",
+          "path": "src/mneh3-v3.1.0.csv"
+        }
+      ]
+    },
+    {
+      "uid": "b99a61a12f52ee7b624d7f1a8f1821ca0ff877be",
+      "status": "sha1_verified",
+      "copies": [
+        {
+          "repository": "mesquita1991/observatorio-fiscal-brasil",
+          "commit": "397246402f3e3efb194677ddc0de7a9b1aa0a82b",
+          "path": "site/mneh3-v3.1.0.json",
+          "size": 203003,
+          "sha1": "b99a61a12f52ee7b624d7f1a8f1821ca0ff877be"
+        }
+      ],
+      "locations": [
+        {
+          "deployment": "dpl_7hSrBm9c2E339ieBftMbxV2YMcJL",
+          "path": "src/mneh3-v3.1.0.json"
+        },
+        {
+          "deployment": "dpl_FjyJxfSHiK2XRuvs6zRd6J2xnZ8e",
+          "path": "src/mneh3-v3.1.0.json"
+        },
+        {
+          "deployment": "dpl_6NFQsYeQS8xQ7cxVLYiJj45Zwc68",
+          "path": "src/mneh3-v3.1.0.json"
+        }
+      ]
+    },
+    {
+      "uid": "9cf32185f867cfbf2e692263db50811150bb32b4",
+      "status": "sha1_verified",
+      "copies": [
+        {
+          "repository": "mesquita1991/observatorio-fiscal-brasil",
+          "commit": "397246402f3e3efb194677ddc0de7a9b1aa0a82b",
+          "path": "site/mneh3-v3.2.0.csv",
+          "size": 46829,
+          "sha1": "9cf32185f867cfbf2e692263db50811150bb32b4"
+        }
+      ],
+      "locations": [
+        {
+          "deployment": "dpl_7hSrBm9c2E339ieBftMbxV2YMcJL",
+          "path": "src/mneh3-v3.2.0.csv"
+        },
+        {
+          "deployment": "dpl_FjyJxfSHiK2XRuvs6zRd6J2xnZ8e",
+          "path": "src/mneh3-v3.2.0.csv"
+        }
+      ]
+    },
+    {
+      "uid": "913b93d30e8036633acb592cf58afefaca7771b7",
+      "status": "sha1_verified",
+      "copies": [
+        {
+          "repository": "mesquita1991/observatorio-fiscal-brasil",
+          "commit": "397246402f3e3efb194677ddc0de7a9b1aa0a82b",
+          "path": "site/mneh3-v3.2.0.json",
+          "size": 212160,
+          "sha1": "913b93d30e8036633acb592cf58afefaca7771b7"
+        }
+      ],
+      "locations": [
+        {
+          "deployment": "dpl_7hSrBm9c2E339ieBftMbxV2YMcJL",
+          "path": "src/mneh3-v3.2.0.json"
+        },
+        {
+          "deployment": "dpl_FjyJxfSHiK2XRuvs6zRd6J2xnZ8e",
+          "path": "src/mneh3-v3.2.0.json"
+        }
+      ]
+    },
+    {
+      "uid": "ed02bdd195d50e0a1d84dc159fe03c755b3f71f5",
+      "status": "sha1_verified",
+      "copies": [
+        {
+          "repository": "mesquita1991/observatorio-fiscal-brasil",
+          "commit": "397246402f3e3efb194677ddc0de7a9b1aa0a82b",
+          "path": "site/mneh3-v3.3.0.csv",
+          "size": 35656,
+          "sha1": "ed02bdd195d50e0a1d84dc159fe03c755b3f71f5"
+        }
+      ],
+      "locations": [
+        {
+          "deployment": "dpl_7hSrBm9c2E339ieBftMbxV2YMcJL",
+          "path": "src/mneh3-v3.3.0.csv"
+        }
+      ]
+    },
+    {
+      "uid": "3fde337cddb85e9ba794079d42655558a7cb179c",
+      "status": "sha1_verified",
+      "copies": [
+        {
+          "repository": "mesquita1991/observatorio-fiscal-brasil",
+          "commit": "397246402f3e3efb194677ddc0de7a9b1aa0a82b",
+          "path": "site/mneh3-v3.3.0.json",
+          "size": 108825,
+          "sha1": "3fde337cddb85e9ba794079d42655558a7cb179c"
+        }
+      ],
+      "locations": [
+        {
+          "deployment": "dpl_7hSrBm9c2E339ieBftMbxV2YMcJL",
+          "path": "src/mneh3-v3.3.0.json"
+        }
+      ]
+    },
+    {
+      "uid": "8216128611f8b98d1a8e41e650d1bcc3da968423",
+      "status": "sha1_verified",
+      "copies": [
+        {
+          "repository": "mesquita1991/observatorio-fiscal-brasil",
+          "commit": "397246402f3e3efb194677ddc0de7a9b1aa0a82b",
+          "path": "site/mneh3.html",
+          "size": 7040,
+          "sha1": "8216128611f8b98d1a8e41e650d1bcc3da968423"
+        }
+      ],
+      "locations": [
+        {
+          "deployment": "dpl_7hSrBm9c2E339ieBftMbxV2YMcJL",
+          "path": "src/mneh3.html"
+        },
+        {
+          "deployment": "dpl_FjyJxfSHiK2XRuvs6zRd6J2xnZ8e",
+          "path": "src/mneh3.html"
+        },
+        {
+          "deployment": "dpl_6NFQsYeQS8xQ7cxVLYiJj45Zwc68",
+          "path": "src/mneh3.html"
+        }
+      ]
+    },
+    {
+      "uid": "f31943ca6257703bccd24237e020a9f544bf53dc",
+      "status": "sha1_verified",
+      "copies": [
+        {
+          "repository": "mesquita1991/observatorio-fiscal-brasil",
+          "commit": "397246402f3e3efb194677ddc0de7a9b1aa0a82b",
+          "path": "site/mneh31.html",
+          "size": 6834,
+          "sha1": "f31943ca6257703bccd24237e020a9f544bf53dc"
+        }
+      ],
+      "locations": [
+        {
+          "deployment": "dpl_7hSrBm9c2E339ieBftMbxV2YMcJL",
+          "path": "src/mneh31.html"
+        },
+        {
+          "deployment": "dpl_FjyJxfSHiK2XRuvs6zRd6J2xnZ8e",
+          "path": "src/mneh31.html"
+        }
+      ]
+    },
+    {
+      "uid": "57d2f851e7c252f10092b1cd4fc3511ab1a094ac",
+      "status": "sha1_verified",
+      "copies": [
+        {
+          "repository": "mesquita1991/observatorio-fiscal-brasil",
+          "commit": "397246402f3e3efb194677ddc0de7a9b1aa0a82b",
+          "path": "site/mneh32.html",
+          "size": 7334,
+          "sha1": "57d2f851e7c252f10092b1cd4fc3511ab1a094ac"
+        }
+      ],
+      "locations": [
+        {
+          "deployment": "dpl_7hSrBm9c2E339ieBftMbxV2YMcJL",
+          "path": "src/mneh32.html"
+        }
+      ]
+    },
+    {
+      "uid": "09be917ab36e84f607e182673109c53145c254b0",
+      "status": "sha1_verified",
+      "copies": [
+        {
+          "repository": "mesquita1991/observatorio-fiscal-brasil",
+          "commit": "397246402f3e3efb194677ddc0de7a9b1aa0a82b",
+          "path": "site/mneh33.html",
+          "size": 6266,
+          "sha1": "09be917ab36e84f607e182673109c53145c254b0"
+        }
+      ],
+      "locations": [
+        {
+          "deployment": "dpl_7hSrBm9c2E339ieBftMbxV2YMcJL",
+          "path": "src/mneh33.html"
+        }
+      ]
+    },
+    {
+      "uid": "7b587f984564e8d731575f1d1a13343895ae0d83",
+      "status": "missing",
+      "copies": [],
+      "locations": [
+        {
+          "deployment": "dpl_FjyJxfSHiK2XRuvs6zRd6J2xnZ8e",
+          "path": "src/index.html"
+        }
+      ]
+    },
+    {
+      "uid": "1fe77032b31bed78f19f4cee29b1194af23ae565",
+      "status": "missing",
+      "copies": [],
+      "locations": [
+        {
+          "deployment": "dpl_FjyJxfSHiK2XRuvs6zRd6J2xnZ8e",
+          "path": "src/mneh32.html"
+        }
+      ]
+    },
+    {
+      "uid": "018e329de2749c31f93190f3ef8053438841a0b1",
+      "status": "missing",
+      "copies": [],
+      "locations": [
+        {
+          "deployment": "dpl_6NFQsYeQS8xQ7cxVLYiJj45Zwc68",
+          "path": "src/index.html"
+        }
+      ]
+    },
+    {
+      "uid": "5ee05cea09bb32f501dc47fa9634c07f53e0c4a8",
+      "status": "missing",
+      "copies": [],
+      "locations": [
+        {
+          "deployment": "dpl_6NFQsYeQS8xQ7cxVLYiJj45Zwc68",
+          "path": "src/mneh31.html"
+        }
+      ]
+    },
+    {
+      "uid": "d8b97afb78e0219a2ee1a222d624cf4513356b4e",
+      "status": "missing",
+      "copies": [],
+      "locations": [
+        {
+          "deployment": "dpl_2sBqeDUMu3wewBTjUSpmUmQ4d4D9",
+          "path": "src/index.html"
+        }
+      ]
+    },
+    {
+      "uid": "e878f8da5e4544171d2b578a894c2155f9de1b1b",
+      "status": "missing",
+      "copies": [],
+      "locations": [
+        {
+          "deployment": "dpl_2sBqeDUMu3wewBTjUSpmUmQ4d4D9",
+          "path": "src/mneh3.html"
+        }
+      ]
+    },
+    {
+      "uid": "e65d12c2da07902a19ff808458b029189fc04f8b",
+      "status": "missing",
+      "copies": [],
+      "locations": [
+        {
+          "deployment": "dpl_4PzaAWaN38b6zVxiQ5RMxGFCfLvD",
+          "path": "src/index.html"
+        }
+      ]
+    },
+    {
+      "uid": "e31a7d3147a87ca5c2a6a2d54e0b20c72fcfdba1",
+      "status": "missing",
+      "copies": [],
+      "locations": [
+        {
+          "deployment": "dpl_4PzaAWaN38b6zVxiQ5RMxGFCfLvD",
+          "path": "src/mneh2.html"
+        }
+      ]
+    },
+    {
+      "uid": "0a07a63b1a25f22a520feffd7fc3fbef57a6abf3",
+      "status": "missing",
+      "copies": [],
+      "locations": [
+        {
+          "deployment": "dpl_CKMcxDLibPiMX4HSkKHxqZBjj4qu",
+          "path": "src/index.html"
+        },
+        {
+          "deployment": "dpl_AnaFeN7riY7wx8gXXHax1Ls4jKk2",
+          "path": "src/src/index.html"
+        },
+        {
+          "deployment": "dpl_AZg6RiRUsXRkYiVPF7NYYPKL2VYG",
+          "path": "src/src/index.html"
+        }
+      ]
+    },
+    {
+      "uid": "881d1aedf259b262b88109051b826dfe8f937bdb",
+      "status": "missing",
+      "copies": [],
+      "locations": [
+        {
+          "deployment": "dpl_CKMcxDLibPiMX4HSkKHxqZBjj4qu",
+          "path": "src/mneh.html"
+        },
+        {
+          "deployment": "dpl_AnaFeN7riY7wx8gXXHax1Ls4jKk2",
+          "path": "src/src/mneh.html"
+        },
+        {
+          "deployment": "dpl_AZg6RiRUsXRkYiVPF7NYYPKL2VYG",
+          "path": "src/src/mneh.html"
+        }
+      ]
+    },
+    {
+      "uid": "3e54e7092114dd1f32a981af428c5fd4a272f92e",
+      "status": "sha1_verified",
+      "copies": [
+        {
+          "repository": "mesquita1991/atlas-historico-fazenda-brasileira",
+          "commit": "0ca255605835fabbba1fb9e1a475972d26ff0da8",
+          "path": "migration/atlas-vercel-20261205/blobs/3e54e7092114dd1f32a981af428c5fd4a272f92e",
+          "size": 117716,
+          "sha1": "3e54e7092114dd1f32a981af428c5fd4a272f92e"
+        }
+      ],
+      "locations": [
+        {
+          "deployment": "dpl_G36sySDfgiiNxNAn6XZ4coG28CCi",
+          "path": "src/index.html"
+        }
+      ]
+    }
+  ]
+}
