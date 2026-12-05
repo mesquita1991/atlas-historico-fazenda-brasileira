@@ -76,11 +76,13 @@
   "retirementAllowed": false,
   "limitations": [
     "Ten original UIDs remain missing.",
-    "No full browser, functions, and dependency validation of all 12 deployments is complete.",
     "Vercel environment variables and localStorage data are not included; retirement remains prohibited.",
     "Operations audit 2026-12-05: environment-variable metadata access returned HTTP 403; values were not read and no alternate access path was attempted.",
     "Public root checks: Vercel and Cloudflare responses matched by SHA-256; GitHub Pages differed. Vercel and Cloudflare /mneh.css and /mneh.js returned HTML, so MNEH asset delivery and functional parity remain unverified.",
-    "No audit of browser localStorage or complete domain, redirect, and external service dependencies has been completed."
+    "No audit of browser localStorage or complete domain, redirect, and external service dependencies has been completed.",
+    "Browser smoke checks in isolated local restorations have now covered all five complete deployments. Four rendered their available HTML without page errors or failed requests; dpl_5p2GSZPkb61zRE3K7pf8VidBQZ59 is only a short link shell. These checks did not validate all interactions or external dependencies.",
+    "Seven incomplete deployments still have no complete isolated restoration or browser test.",
+    "The Vercel deployment-file content tool returned truncated responses for all ten missing UIDs (each explicitly marked truncated); none was used for hashing or recovery."
   ],
   "files": [
     {
@@ -1270,6 +1272,38 @@
       "interaction": "search for Guido Mantega returned 2 records",
       "note": "favicon request returned 404; not required by application",
       "result": "smoke checks passed"
+    },
+    {
+      "deployment": "dpl_2BLoiQacnqwwqaeNuP6ceXfef2ct",
+      "environment": "isolated local HTTP restoration, Playwright Chromium",
+      "page": "index.html and relatorio.html returned HTTP 200; index rendered 5 tables and 19,450 body-text characters; report rendered 44,779 body-text characters",
+      "runtime": "no page errors or failed requests observed",
+      "interaction": "No interaction-specific assertions in this pass",
+      "result": "browser smoke passed; no full dependency or external service validation"
+    },
+    {
+      "deployment": "dpl_5p2GSZPkb61zRE3K7pf8VidBQZ59",
+      "environment": "isolated local HTTP restoration, Playwright Chromium",
+      "page": "index.html returned HTTP 200; title Atlas Histórico; 43 body-text characters",
+      "runtime": "no page errors or failed requests observed",
+      "interaction": "Page contains a link to atlas-historico-fazenda-brasileira.pages.dev; link target was not followed",
+      "result": "smoke only; deployment is a redirect/link shell and is not shown to reproduce Atlas functionality"
+    },
+    {
+      "deployment": "dpl_7hSrBm9c2E339ieBftMbxV2YMcJL",
+      "environment": "isolated local HTTP restoration, Playwright Chromium",
+      "page": "index.html, mneh.html, mneh2.html, mneh3.html, mneh31.html, mneh32.html, mneh33.html, relatorio.html returned HTTP 200; MNEH pages rendered 3–5 tables and 21,237–37,781 body-text characters",
+      "runtime": "no page errors or failed requests observed",
+      "interaction": "No interaction-specific assertions in this pass",
+      "result": "browser smoke passed for all restored HTML pages; no full dependency or external service validation"
+    },
+    {
+      "deployment": "dpl_G36sySDfgiiNxNAn6XZ4coG28CCi",
+      "environment": "isolated local HTTP restoration, Playwright Chromium",
+      "page": "index.html and relatorio.html returned HTTP 200; index rendered 1 table and 10,872 body-text characters; report rendered 44,779 body-text characters",
+      "runtime": "no page errors or failed requests observed",
+      "interaction": "No interaction-specific assertions in this pass",
+      "result": "browser smoke passed; no full dependency or external service validation"
     }
   ],
   "operationsAudit": {
@@ -1336,5 +1370,13 @@
       }
     ],
     "interpretation": "Vercel and Cloudflare root response bytes match in this check; GitHub Pages differs. MNEH CSS and JS URL probes on both Vercel and Cloudflare returned HTML matching the root, so service parity is not established."
+  },
+  "recoverySearch": {
+    "checkedAt": "2026-12-05",
+    "source": "Existing GitHub Actions artifact github-pages, run 47526246919, artifact 15934478917, main commit 22d2623a5563d181a06e3ea00b2d56e84e5c02d3",
+    "archiveSha256": "357c80eedc3f76007dcf666801af821ea2b42fd4cbfbedc2bcdecf2974103f40",
+    "filesScanned": 19,
+    "pendingUidMatches": 0,
+    "note": "Artifact extracted to a temporary work directory; no files copied into recovery archive."
   }
 }
