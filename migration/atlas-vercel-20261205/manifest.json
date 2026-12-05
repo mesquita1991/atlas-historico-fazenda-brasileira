@@ -6,13 +6,14 @@
   "hashAlgorithm": "SHA-1 of raw bytes (Vercel uid)",
   "deploymentCount": 12,
   "uniqueFileCount": 38,
-  "recoveredCount": 8,
-  "missingCount": 30,
+  "recoveredCount": 28,
+  "missingCount": 10,
   "retirementAllowed": false,
   "limitations": [
-    "Vercel returned truncated base64 for 36 larger files. Other account returned 401.",
-    "Previous archive branch/commit 397246402f3e3efb194677ddc0de7a9b1aa0a82b not found in current repository.",
-    "No functional browser validation; localStorage and environment audit remain pending."
+    "Ten original UIDs remain unavailable in complete form.",
+    "Vercel responses for the remaining files were truncated; no truncated content was used.",
+    "No full functional validation of all 12 deployments has been completed.",
+    "Vercel environment settings and any external/localStorage data remain outside this static archive."
   ],
   "files": [
     {
@@ -65,8 +66,9 @@
       ],
       "status": "sha1_verified",
       "size": 5325,
-      "source": "mesquita1991/atlas-historico-fazenda-brasileira@22d2623a5563d181a06e3ea00b2d56e84e5c02d3:IPCA_Brasil_1994_2026.csv",
-      "archivePath": "blobs/c7e3eb7f04470ea5209ba095541022c4ee791694"
+      "source": "mesquita1991/observatorio-fiscal-brasil@397246402f3e3efb194677ddc0de7a9b1aa0a82b:site/IPCA_Brasil_1994_2026.csv",
+      "archivePath": "blobs/c7e3eb7f04470ea5209ba095541022c4ee791694",
+      "sha256": "4e20efbd16f753fce653117a26dfd67b07e6841de599880d690b6f04d75dc243"
     },
     {
       "uid": "4bbb8b11a9f3244aaa6459ecd2a752fe776379fb",
@@ -118,8 +120,9 @@
       ],
       "status": "sha1_verified",
       "size": 128814,
-      "source": "JSON formatado exatamente como implantação inicial, a partir da base HTML preservada",
-      "archivePath": "blobs/4bbb8b11a9f3244aaa6459ecd2a752fe776379fb"
+      "source": "mesquita1991/observatorio-fiscal-brasil@397246402f3e3efb194677ddc0de7a9b1aa0a82b:site/atlas_dados.json",
+      "archivePath": "blobs/4bbb8b11a9f3244aaa6459ecd2a752fe776379fb",
+      "sha256": "21cf52fe9b3a0b7bb5f223755b879ffbd446808ed9f7858ee0116584fd131e5b"
     },
     {
       "uid": "70b8bd849252d75069e9c522132c894301371a3b",
@@ -171,8 +174,9 @@
       ],
       "status": "sha1_verified",
       "size": 18268,
-      "source": "mesquita1991/atlas-historico-fazenda-brasileira@22d2623a5563d181a06e3ea00b2d56e84e5c02d3:cronologia.csv",
-      "archivePath": "blobs/70b8bd849252d75069e9c522132c894301371a3b"
+      "source": "mesquita1991/observatorio-fiscal-brasil@397246402f3e3efb194677ddc0de7a9b1aa0a82b:site/cronologia.csv",
+      "archivePath": "blobs/70b8bd849252d75069e9c522132c894301371a3b",
+      "sha256": "ca8577042e94c8055abb03adfe97da0a1834dd8786379f15d8be2dfdf56ff675"
     },
     {
       "uid": "c7c88c0d74e179709bec65311072c81f934ea513",
@@ -186,7 +190,11 @@
           "path": "src/src/index.html"
         }
       ],
-      "status": "missing"
+      "status": "sha1_verified",
+      "size": 117905,
+      "sha256": "1897a84782d23480cd649cd86b1d7bd3d1cc06bd11577f387b9b9c024ccba664",
+      "archivePath": "blobs/c7c88c0d74e179709bec65311072c81f934ea513",
+      "source": "local:work/atlas/src/index.html"
     },
     {
       "uid": "6b761b9152a314c950fbc7cf5f49b9057f9d960d",
@@ -200,7 +208,11 @@
           "path": "src/src/mneh.css"
         }
       ],
-      "status": "missing"
+      "status": "sha1_verified",
+      "size": 2184,
+      "sha256": "b0b7d631ef292131687831d372f036aa16e3cd384fca3ee83d6267727dc4342b",
+      "archivePath": "blobs/6b761b9152a314c950fbc7cf5f49b9057f9d960d",
+      "source": "local:work/atlas/src/mneh.css"
     },
     {
       "uid": "ed714fee0391ebbd055947178b5cfdabdacf27a9",
@@ -214,7 +226,11 @@
           "path": "src/src/mneh.js"
         }
       ],
-      "status": "missing"
+      "status": "sha1_verified",
+      "size": 27950,
+      "sha256": "c290a755013b22651afded9bba829645fda4aacfbeb94248b9c9dd950ac8c2ac",
+      "archivePath": "blobs/ed714fee0391ebbd055947178b5cfdabdacf27a9",
+      "source": "local:work/atlas/src/mneh.js"
     },
     {
       "uid": "1edcf7dbc634f49819126f3ff011180ffa8e92f6",
@@ -266,8 +282,9 @@
       ],
       "status": "sha1_verified",
       "size": 47121,
-      "source": "Reprodução determinística do relatório HTML da implantação inicial, a partir da transcrição preservada",
-      "archivePath": "blobs/1edcf7dbc634f49819126f3ff011180ffa8e92f6"
+      "source": "mesquita1991/observatorio-fiscal-brasil@397246402f3e3efb194677ddc0de7a9b1aa0a82b:site/relatorio.html",
+      "archivePath": "blobs/1edcf7dbc634f49819126f3ff011180ffa8e92f6",
+      "sha256": "46eadd8c46489733de1b4ec9482b5a456e8b56f82077e106f09c6bb4ab192ad7"
     },
     {
       "uid": "4b814e1e5f1d7408e8ea0c76333f25b28250fc3d",
@@ -319,8 +336,9 @@
       ],
       "status": "sha1_verified",
       "size": 31338,
-      "source": "mesquita1991/atlas-historico-fazenda-brasileira@22d2623a5563d181a06e3ea00b2d56e84e5c02d3:series_nacionais_v1.csv",
-      "archivePath": "blobs/4b814e1e5f1d7408e8ea0c76333f25b28250fc3d"
+      "source": "mesquita1991/observatorio-fiscal-brasil@397246402f3e3efb194677ddc0de7a9b1aa0a82b:site/series_nacionais.csv",
+      "archivePath": "blobs/4b814e1e5f1d7408e8ea0c76333f25b28250fc3d",
+      "sha256": "bba172790ee9f756347d0d7be45b3e8ebd549ae0a4666c20d586a81e765cda2d"
     },
     {
       "uid": "a7a7c6f8b21a87753074a2cbd6392c947a314434",
@@ -333,7 +351,8 @@
       "status": "sha1_verified",
       "size": 214,
       "source": "Vercel dpl_5p2GSZPkb61zRE3K7pf8VidBQZ59: src/index.html (resposta integral)",
-      "archivePath": "blobs/a7a7c6f8b21a87753074a2cbd6392c947a314434"
+      "archivePath": "blobs/a7a7c6f8b21a87753074a2cbd6392c947a314434",
+      "sha256": "e7cbf758128d9d6d0e9ac24f1424339170e80374ce27c9b04d4919fc07378afd"
     },
     {
       "uid": "7c1fff583217261352991c08bdb995ecb2f33b27",
@@ -346,7 +365,8 @@
       "status": "sha1_verified",
       "size": 308,
       "source": "Vercel dpl_5p2GSZPkb61zRE3K7pf8VidBQZ59: src/vercel.json (resposta integral)",
-      "archivePath": "blobs/7c1fff583217261352991c08bdb995ecb2f33b27"
+      "archivePath": "blobs/7c1fff583217261352991c08bdb995ecb2f33b27",
+      "sha256": "820b48ef52b02d0197a8e8eac9b0f555d8298473079f25616196eee57b6a23a9"
     },
     {
       "uid": "773f2945bca549c189ee1e3dc4a7648f1ebdd17d",
@@ -356,7 +376,11 @@
           "path": "src/index.html"
         }
       ],
-      "status": "missing"
+      "status": "sha1_verified",
+      "size": 117930,
+      "sha256": "888c162e816dbb0b46e05b466894c1b0821b679587bce6154129b11802dd6caf",
+      "archivePath": "blobs/773f2945bca549c189ee1e3dc4a7648f1ebdd17d",
+      "source": "mesquita1991/observatorio-fiscal-brasil@397246402f3e3efb194677ddc0de7a9b1aa0a82b:site/index.html"
     },
     {
       "uid": "5b2e61519267e9fc63796b80dab80ad23514d6af",
@@ -394,7 +418,11 @@
           "path": "src/src/mneh-engine.js"
         }
       ],
-      "status": "missing"
+      "status": "sha1_verified",
+      "size": 5113,
+      "sha256": "d8cc857a12e9ed902c335aa8801773bceeae17e897efe382573e4702d77adbaa",
+      "archivePath": "blobs/5b2e61519267e9fc63796b80dab80ad23514d6af",
+      "source": "mesquita1991/observatorio-fiscal-brasil@397246402f3e3efb194677ddc0de7a9b1aa0a82b:site/mneh-engine.js"
     },
     {
       "uid": "f1a3d87db3f724927cf0e79c3d154200a60a3f79",
@@ -420,7 +448,11 @@
           "path": "src/mneh.html"
         }
       ],
-      "status": "missing"
+      "status": "sha1_verified",
+      "size": 14644,
+      "sha256": "cc4872735cd282cc840943eebdedd24b494403b7e62cab3a21ed4cf3ff306456",
+      "archivePath": "blobs/f1a3d87db3f724927cf0e79c3d154200a60a3f79",
+      "source": "mesquita1991/observatorio-fiscal-brasil@397246402f3e3efb194677ddc0de7a9b1aa0a82b:site/mneh.html"
     },
     {
       "uid": "00ee369b718ec4cbd35d39f5d5e64a4f852e5a8c",
@@ -446,7 +478,11 @@
           "path": "src/mneh2-engine.js"
         }
       ],
-      "status": "missing"
+      "status": "sha1_verified",
+      "size": 6406,
+      "sha256": "d34e7646acea73bc3629a9c1c9aa268fd414215fb52ea6f322ba739eb3820179",
+      "archivePath": "blobs/00ee369b718ec4cbd35d39f5d5e64a4f852e5a8c",
+      "source": "mesquita1991/observatorio-fiscal-brasil@397246402f3e3efb194677ddc0de7a9b1aa0a82b:site/mneh2-engine.js"
     },
     {
       "uid": "7e03e9063b4fa461e1fdb3273be56604c302e594",
@@ -468,7 +504,11 @@
           "path": "src/mneh2.html"
         }
       ],
-      "status": "missing"
+      "status": "sha1_verified",
+      "size": 12572,
+      "sha256": "5d4b22a5ca303d19a47bcb849c045e55870990f5fe7139b16af4307db06b263f",
+      "archivePath": "blobs/7e03e9063b4fa461e1fdb3273be56604c302e594",
+      "source": "mesquita1991/observatorio-fiscal-brasil@397246402f3e3efb194677ddc0de7a9b1aa0a82b:site/mneh2.html"
     },
     {
       "uid": "4e9f97a34b75c284438341df9c1a7fa9b91f7804",
@@ -490,7 +530,11 @@
           "path": "src/mneh3-v3.0.0.csv"
         }
       ],
-      "status": "missing"
+      "status": "sha1_verified",
+      "size": 42508,
+      "sha256": "0ea74c20cde296e9231546b31c9e7d32587d11823b025b9eb2977efe4787e6d7",
+      "archivePath": "blobs/4e9f97a34b75c284438341df9c1a7fa9b91f7804",
+      "source": "mesquita1991/observatorio-fiscal-brasil@397246402f3e3efb194677ddc0de7a9b1aa0a82b:site/mneh3-v3.0.0.csv"
     },
     {
       "uid": "66de4bd35e19256b240d6f99e5f33a8e766b4faf",
@@ -512,7 +556,11 @@
           "path": "src/mneh3-v3.0.0.json"
         }
       ],
-      "status": "missing"
+      "status": "sha1_verified",
+      "size": 107793,
+      "sha256": "6d46dfb2a6c1c253989d337b2d1240b75dee85167021d071b21c8c39d833fc15",
+      "archivePath": "blobs/66de4bd35e19256b240d6f99e5f33a8e766b4faf",
+      "source": "mesquita1991/observatorio-fiscal-brasil@397246402f3e3efb194677ddc0de7a9b1aa0a82b:site/mneh3-v3.0.0.json"
     },
     {
       "uid": "abe8098f39176825d41f2db024349e3474a3f88d",
@@ -530,7 +578,11 @@
           "path": "src/mneh3-v3.1.0.csv"
         }
       ],
-      "status": "missing"
+      "status": "sha1_verified",
+      "size": 48259,
+      "sha256": "b1f16be672a4fc1664c2a8a6dfd6271437f0a23e57eb45b1a18b10bc0f9aead0",
+      "archivePath": "blobs/abe8098f39176825d41f2db024349e3474a3f88d",
+      "source": "mesquita1991/observatorio-fiscal-brasil@397246402f3e3efb194677ddc0de7a9b1aa0a82b:site/mneh3-v3.1.0.csv"
     },
     {
       "uid": "b99a61a12f52ee7b624d7f1a8f1821ca0ff877be",
@@ -548,7 +600,11 @@
           "path": "src/mneh3-v3.1.0.json"
         }
       ],
-      "status": "missing"
+      "status": "sha1_verified",
+      "size": 203003,
+      "sha256": "e863233b4c3fe4c2b7741bd782e5fa51ab68b587333a3583e781ddc89d890bef",
+      "archivePath": "blobs/b99a61a12f52ee7b624d7f1a8f1821ca0ff877be",
+      "source": "mesquita1991/observatorio-fiscal-brasil@397246402f3e3efb194677ddc0de7a9b1aa0a82b:site/mneh3-v3.1.0.json"
     },
     {
       "uid": "9cf32185f867cfbf2e692263db50811150bb32b4",
@@ -562,7 +618,11 @@
           "path": "src/mneh3-v3.2.0.csv"
         }
       ],
-      "status": "missing"
+      "status": "sha1_verified",
+      "size": 46829,
+      "sha256": "045b896cd4f306e8142226fdfaf3f7eea10d280605a1a821fe56f35802db3e4a",
+      "archivePath": "blobs/9cf32185f867cfbf2e692263db50811150bb32b4",
+      "source": "mesquita1991/observatorio-fiscal-brasil@397246402f3e3efb194677ddc0de7a9b1aa0a82b:site/mneh3-v3.2.0.csv"
     },
     {
       "uid": "913b93d30e8036633acb592cf58afefaca7771b7",
@@ -576,7 +636,11 @@
           "path": "src/mneh3-v3.2.0.json"
         }
       ],
-      "status": "missing"
+      "status": "sha1_verified",
+      "size": 212160,
+      "sha256": "4f691cf4c36d5e6d6f4060b108a1bd0f7365dffbd8976ee7e17ab890416bd488",
+      "archivePath": "blobs/913b93d30e8036633acb592cf58afefaca7771b7",
+      "source": "mesquita1991/observatorio-fiscal-brasil@397246402f3e3efb194677ddc0de7a9b1aa0a82b:site/mneh3-v3.2.0.json"
     },
     {
       "uid": "ed02bdd195d50e0a1d84dc159fe03c755b3f71f5",
@@ -586,7 +650,11 @@
           "path": "src/mneh3-v3.3.0.csv"
         }
       ],
-      "status": "missing"
+      "status": "sha1_verified",
+      "size": 35656,
+      "sha256": "469620a547aeba5564062719f85d3d346b1a7d02e44c7f4bb9f4d4dd2b048db5",
+      "archivePath": "blobs/ed02bdd195d50e0a1d84dc159fe03c755b3f71f5",
+      "source": "mesquita1991/observatorio-fiscal-brasil@397246402f3e3efb194677ddc0de7a9b1aa0a82b:site/mneh3-v3.3.0.csv"
     },
     {
       "uid": "3fde337cddb85e9ba794079d42655558a7cb179c",
@@ -596,7 +664,11 @@
           "path": "src/mneh3-v3.3.0.json"
         }
       ],
-      "status": "missing"
+      "status": "sha1_verified",
+      "size": 108825,
+      "sha256": "9994fd45018da75a9dd9b95a45ef8c05b2d92709e73f6953c943233f65458aad",
+      "archivePath": "blobs/3fde337cddb85e9ba794079d42655558a7cb179c",
+      "source": "mesquita1991/observatorio-fiscal-brasil@397246402f3e3efb194677ddc0de7a9b1aa0a82b:site/mneh3-v3.3.0.json"
     },
     {
       "uid": "8216128611f8b98d1a8e41e650d1bcc3da968423",
@@ -614,7 +686,11 @@
           "path": "src/mneh3.html"
         }
       ],
-      "status": "missing"
+      "status": "sha1_verified",
+      "size": 7040,
+      "sha256": "cb3d5aa01aa72e46fb411e6521425c022fa67c1980001880c00162235b1e8a3e",
+      "archivePath": "blobs/8216128611f8b98d1a8e41e650d1bcc3da968423",
+      "source": "mesquita1991/observatorio-fiscal-brasil@397246402f3e3efb194677ddc0de7a9b1aa0a82b:site/mneh3.html"
     },
     {
       "uid": "f31943ca6257703bccd24237e020a9f544bf53dc",
@@ -628,7 +704,11 @@
           "path": "src/mneh31.html"
         }
       ],
-      "status": "missing"
+      "status": "sha1_verified",
+      "size": 6834,
+      "sha256": "fc328c6e6db552f10c25aa4fd77cfb54cd8354187f01c3087a6b29bc56b7666d",
+      "archivePath": "blobs/f31943ca6257703bccd24237e020a9f544bf53dc",
+      "source": "mesquita1991/observatorio-fiscal-brasil@397246402f3e3efb194677ddc0de7a9b1aa0a82b:site/mneh31.html"
     },
     {
       "uid": "57d2f851e7c252f10092b1cd4fc3511ab1a094ac",
@@ -638,7 +718,11 @@
           "path": "src/mneh32.html"
         }
       ],
-      "status": "missing"
+      "status": "sha1_verified",
+      "size": 7334,
+      "sha256": "e620aeaf6cd1e73c66af1318101d46a6053c3fa694027ccc56b52502674d4384",
+      "archivePath": "blobs/57d2f851e7c252f10092b1cd4fc3511ab1a094ac",
+      "source": "mesquita1991/observatorio-fiscal-brasil@397246402f3e3efb194677ddc0de7a9b1aa0a82b:site/mneh32.html"
     },
     {
       "uid": "09be917ab36e84f607e182673109c53145c254b0",
@@ -648,7 +732,11 @@
           "path": "src/mneh33.html"
         }
       ],
-      "status": "missing"
+      "status": "sha1_verified",
+      "size": 6266,
+      "sha256": "97e793197efb87bbf5e93708a844e9e43c112b1f45c10510e43bb41dc3a8068f",
+      "archivePath": "blobs/09be917ab36e84f607e182673109c53145c254b0",
+      "source": "mesquita1991/observatorio-fiscal-brasil@397246402f3e3efb194677ddc0de7a9b1aa0a82b:site/mneh33.html"
     },
     {
       "uid": "7b587f984564e8d731575f1d1a13343895ae0d83",
@@ -777,7 +865,8 @@
       "status": "sha1_verified",
       "size": 117716,
       "source": "Reprodução determinística da publicação inicial usando index_v1_original.html",
-      "archivePath": "blobs/3e54e7092114dd1f32a981af428c5fd4a272f92e"
+      "archivePath": "blobs/3e54e7092114dd1f32a981af428c5fd4a272f92e",
+      "sha256": "0bc6c4154d34108053c853a3c395a821cf81c6d6930c8fbae815eb1a5c06d2ec"
     }
   ],
   "deployments": [

@@ -1,26 +1,26 @@
 {
   "schema": 1,
   "checkedAt": "2026-12-05",
-  "method": "Read entire files as base64 via GitHub; decode bytes; calculate SHA-1 with self-test abc; compare to original Vercel UID",
+  "method": "Full raw-byte read from pinned public GitHub commits and exact local source matches; calculate SHA-1 against Vercel UID and SHA-256; verify each archived blob by raw readback.",
   "originalArchiveCommit": "0ca255605835fabbba1fb9e1a475972d26ff0da8",
   "historicalArchiveCommit": "397246402f3e3efb194677ddc0de7a9b1aa0a82b",
   "verifiedHistorical": 22,
-  "verifiedOriginal": 8,
+  "verifiedOriginal": 11,
   "overlap": 5,
   "uniqueTotal": 38,
-  "verifiedUnique": 25,
-  "missingUnique": 13,
-  "uniqueBytes": 1338276,
+  "verifiedUnique": 28,
+  "missingUnique": 10,
+  "uniqueBytes": 1486315,
   "deployments": [
     {
       "id": "dpl_AnFtQLSg9xUG7TLVCPsryocLMd9w",
       "required": 8,
-      "recoverable": false
+      "recoverable": true
     },
     {
       "id": "dpl_2BLoiQacnqwwqaeNuP6ceXfef2ct",
       "required": 8,
-      "recoverable": false
+      "recoverable": true
     },
     {
       "id": "dpl_5p2GSZPkb61zRE3K7pf8VidBQZ59",
@@ -75,8 +75,9 @@
   ],
   "retirementAllowed": false,
   "limitations": [
-    "13 original blobs still missing; no complete functional browser validation; no production alteration.",
-    "Historical files were verified from their existing repository; not duplicated into the Atlas repository."
+    "Ten original UIDs remain missing.",
+    "No full browser, functions, and dependency validation of all 12 deployments is complete.",
+    "Vercel environment variables and localStorage data are not included; retirement remains prohibited."
   ],
   "files": [
     {
@@ -143,7 +144,11 @@
           "deployment": "dpl_G36sySDfgiiNxNAn6XZ4coG28CCi",
           "path": "src/IPCA_Brasil_1994_2026.csv"
         }
-      ]
+      ],
+      "size": 5325,
+      "sha256": "4e20efbd16f753fce653117a26dfd67b07e6841de599880d690b6f04d75dc243",
+      "archivePath": "migration\\atlas-vercel-20261205/blobs/c7e3eb7f04470ea5209ba095541022c4ee791694",
+      "archiveSource": "mesquita1991/observatorio-fiscal-brasil@397246402f3e3efb194677ddc0de7a9b1aa0a82b:site/IPCA_Brasil_1994_2026.csv"
     },
     {
       "uid": "4bbb8b11a9f3244aaa6459ecd2a752fe776379fb",
@@ -209,7 +214,11 @@
           "deployment": "dpl_G36sySDfgiiNxNAn6XZ4coG28CCi",
           "path": "src/atlas_dados.json"
         }
-      ]
+      ],
+      "size": 128814,
+      "sha256": "21cf52fe9b3a0b7bb5f223755b879ffbd446808ed9f7858ee0116584fd131e5b",
+      "archivePath": "migration\\atlas-vercel-20261205/blobs/4bbb8b11a9f3244aaa6459ecd2a752fe776379fb",
+      "archiveSource": "mesquita1991/observatorio-fiscal-brasil@397246402f3e3efb194677ddc0de7a9b1aa0a82b:site/atlas_dados.json"
     },
     {
       "uid": "70b8bd849252d75069e9c522132c894301371a3b",
@@ -275,12 +284,25 @@
           "deployment": "dpl_G36sySDfgiiNxNAn6XZ4coG28CCi",
           "path": "src/cronologia.csv"
         }
-      ]
+      ],
+      "size": 18268,
+      "sha256": "ca8577042e94c8055abb03adfe97da0a1834dd8786379f15d8be2dfdf56ff675",
+      "archivePath": "migration\\atlas-vercel-20261205/blobs/70b8bd849252d75069e9c522132c894301371a3b",
+      "archiveSource": "mesquita1991/observatorio-fiscal-brasil@397246402f3e3efb194677ddc0de7a9b1aa0a82b:site/cronologia.csv"
     },
     {
       "uid": "c7c88c0d74e179709bec65311072c81f934ea513",
-      "status": "missing",
-      "copies": [],
+      "status": "sha1_verified",
+      "copies": [
+        {
+          "repository": "local recovery source",
+          "commit": "raw SHA-1 match to Vercel UID",
+          "path": "local:work/atlas/src/index.html",
+          "size": 117905,
+          "sha1": "c7c88c0d74e179709bec65311072c81f934ea513",
+          "sha256": "1897a84782d23480cd649cd86b1d7bd3d1cc06bd11577f387b9b9c024ccba664"
+        }
+      ],
       "locations": [
         {
           "deployment": "dpl_AnFtQLSg9xUG7TLVCPsryocLMd9w",
@@ -290,12 +312,25 @@
           "deployment": "dpl_2BLoiQacnqwwqaeNuP6ceXfef2ct",
           "path": "src/src/index.html"
         }
-      ]
+      ],
+      "size": 117905,
+      "sha256": "1897a84782d23480cd649cd86b1d7bd3d1cc06bd11577f387b9b9c024ccba664",
+      "archivePath": "migration\\atlas-vercel-20261205/blobs/c7c88c0d74e179709bec65311072c81f934ea513",
+      "archiveSource": "local:work/atlas/src/index.html"
     },
     {
       "uid": "6b761b9152a314c950fbc7cf5f49b9057f9d960d",
-      "status": "missing",
-      "copies": [],
+      "status": "sha1_verified",
+      "copies": [
+        {
+          "repository": "local recovery source",
+          "commit": "raw SHA-1 match to Vercel UID",
+          "path": "local:work/atlas/src/mneh.css",
+          "size": 2184,
+          "sha1": "6b761b9152a314c950fbc7cf5f49b9057f9d960d",
+          "sha256": "b0b7d631ef292131687831d372f036aa16e3cd384fca3ee83d6267727dc4342b"
+        }
+      ],
       "locations": [
         {
           "deployment": "dpl_AnFtQLSg9xUG7TLVCPsryocLMd9w",
@@ -305,12 +340,25 @@
           "deployment": "dpl_2BLoiQacnqwwqaeNuP6ceXfef2ct",
           "path": "src/src/mneh.css"
         }
-      ]
+      ],
+      "size": 2184,
+      "sha256": "b0b7d631ef292131687831d372f036aa16e3cd384fca3ee83d6267727dc4342b",
+      "archivePath": "migration\\atlas-vercel-20261205/blobs/6b761b9152a314c950fbc7cf5f49b9057f9d960d",
+      "archiveSource": "local:work/atlas/src/mneh.css"
     },
     {
       "uid": "ed714fee0391ebbd055947178b5cfdabdacf27a9",
-      "status": "missing",
-      "copies": [],
+      "status": "sha1_verified",
+      "copies": [
+        {
+          "repository": "local recovery source",
+          "commit": "raw SHA-1 match to Vercel UID",
+          "path": "local:work/atlas/src/mneh.js",
+          "size": 27950,
+          "sha1": "ed714fee0391ebbd055947178b5cfdabdacf27a9",
+          "sha256": "c290a755013b22651afded9bba829645fda4aacfbeb94248b9c9dd950ac8c2ac"
+        }
+      ],
       "locations": [
         {
           "deployment": "dpl_AnFtQLSg9xUG7TLVCPsryocLMd9w",
@@ -320,7 +368,11 @@
           "deployment": "dpl_2BLoiQacnqwwqaeNuP6ceXfef2ct",
           "path": "src/src/mneh.js"
         }
-      ]
+      ],
+      "size": 27950,
+      "sha256": "c290a755013b22651afded9bba829645fda4aacfbeb94248b9c9dd950ac8c2ac",
+      "archivePath": "migration\\atlas-vercel-20261205/blobs/ed714fee0391ebbd055947178b5cfdabdacf27a9",
+      "archiveSource": "local:work/atlas/src/mneh.js"
     },
     {
       "uid": "1edcf7dbc634f49819126f3ff011180ffa8e92f6",
@@ -386,7 +438,11 @@
           "deployment": "dpl_G36sySDfgiiNxNAn6XZ4coG28CCi",
           "path": "src/relatorio.html"
         }
-      ]
+      ],
+      "size": 47121,
+      "sha256": "46eadd8c46489733de1b4ec9482b5a456e8b56f82077e106f09c6bb4ab192ad7",
+      "archivePath": "migration\\atlas-vercel-20261205/blobs/1edcf7dbc634f49819126f3ff011180ffa8e92f6",
+      "archiveSource": "mesquita1991/observatorio-fiscal-brasil@397246402f3e3efb194677ddc0de7a9b1aa0a82b:site/relatorio.html"
     },
     {
       "uid": "4b814e1e5f1d7408e8ea0c76333f25b28250fc3d",
@@ -452,7 +508,11 @@
           "deployment": "dpl_G36sySDfgiiNxNAn6XZ4coG28CCi",
           "path": "src/series_nacionais.csv"
         }
-      ]
+      ],
+      "size": 31338,
+      "sha256": "bba172790ee9f756347d0d7be45b3e8ebd549ae0a4666c20d586a81e765cda2d",
+      "archivePath": "migration\\atlas-vercel-20261205/blobs/4b814e1e5f1d7408e8ea0c76333f25b28250fc3d",
+      "archiveSource": "mesquita1991/observatorio-fiscal-brasil@397246402f3e3efb194677ddc0de7a9b1aa0a82b:site/series_nacionais.csv"
     },
     {
       "uid": "a7a7c6f8b21a87753074a2cbd6392c947a314434",
@@ -471,7 +531,10 @@
           "deployment": "dpl_5p2GSZPkb61zRE3K7pf8VidBQZ59",
           "path": "src/index.html"
         }
-      ]
+      ],
+      "size": 214,
+      "sha256": "e7cbf758128d9d6d0e9ac24f1424339170e80374ce27c9b04d4919fc07378afd",
+      "archivePath": "migration\\atlas-vercel-20261205/blobs/a7a7c6f8b21a87753074a2cbd6392c947a314434"
     },
     {
       "uid": "7c1fff583217261352991c08bdb995ecb2f33b27",
@@ -490,7 +553,10 @@
           "deployment": "dpl_5p2GSZPkb61zRE3K7pf8VidBQZ59",
           "path": "src/vercel.json"
         }
-      ]
+      ],
+      "size": 308,
+      "sha256": "820b48ef52b02d0197a8e8eac9b0f555d8298473079f25616196eee57b6a23a9",
+      "archivePath": "migration\\atlas-vercel-20261205/blobs/7c1fff583217261352991c08bdb995ecb2f33b27"
     },
     {
       "uid": "773f2945bca549c189ee1e3dc4a7648f1ebdd17d",
@@ -509,7 +575,11 @@
           "deployment": "dpl_7hSrBm9c2E339ieBftMbxV2YMcJL",
           "path": "src/index.html"
         }
-      ]
+      ],
+      "size": 117930,
+      "sha256": "888c162e816dbb0b46e05b466894c1b0821b679587bce6154129b11802dd6caf",
+      "archivePath": "migration\\atlas-vercel-20261205/blobs/773f2945bca549c189ee1e3dc4a7648f1ebdd17d",
+      "archiveSource": "mesquita1991/observatorio-fiscal-brasil@397246402f3e3efb194677ddc0de7a9b1aa0a82b:site/index.html"
     },
     {
       "uid": "5b2e61519267e9fc63796b80dab80ad23514d6af",
@@ -556,7 +626,11 @@
           "deployment": "dpl_AZg6RiRUsXRkYiVPF7NYYPKL2VYG",
           "path": "src/src/mneh-engine.js"
         }
-      ]
+      ],
+      "size": 5113,
+      "sha256": "d8cc857a12e9ed902c335aa8801773bceeae17e897efe382573e4702d77adbaa",
+      "archivePath": "migration\\atlas-vercel-20261205/blobs/5b2e61519267e9fc63796b80dab80ad23514d6af",
+      "archiveSource": "mesquita1991/observatorio-fiscal-brasil@397246402f3e3efb194677ddc0de7a9b1aa0a82b:site/mneh-engine.js"
     },
     {
       "uid": "f1a3d87db3f724927cf0e79c3d154200a60a3f79",
@@ -591,7 +665,11 @@
           "deployment": "dpl_4PzaAWaN38b6zVxiQ5RMxGFCfLvD",
           "path": "src/mneh.html"
         }
-      ]
+      ],
+      "size": 14644,
+      "sha256": "cc4872735cd282cc840943eebdedd24b494403b7e62cab3a21ed4cf3ff306456",
+      "archivePath": "migration\\atlas-vercel-20261205/blobs/f1a3d87db3f724927cf0e79c3d154200a60a3f79",
+      "archiveSource": "mesquita1991/observatorio-fiscal-brasil@397246402f3e3efb194677ddc0de7a9b1aa0a82b:site/mneh.html"
     },
     {
       "uid": "00ee369b718ec4cbd35d39f5d5e64a4f852e5a8c",
@@ -626,7 +704,11 @@
           "deployment": "dpl_4PzaAWaN38b6zVxiQ5RMxGFCfLvD",
           "path": "src/mneh2-engine.js"
         }
-      ]
+      ],
+      "size": 6406,
+      "sha256": "d34e7646acea73bc3629a9c1c9aa268fd414215fb52ea6f322ba739eb3820179",
+      "archivePath": "migration\\atlas-vercel-20261205/blobs/00ee369b718ec4cbd35d39f5d5e64a4f852e5a8c",
+      "archiveSource": "mesquita1991/observatorio-fiscal-brasil@397246402f3e3efb194677ddc0de7a9b1aa0a82b:site/mneh2-engine.js"
     },
     {
       "uid": "7e03e9063b4fa461e1fdb3273be56604c302e594",
@@ -657,7 +739,11 @@
           "deployment": "dpl_2sBqeDUMu3wewBTjUSpmUmQ4d4D9",
           "path": "src/mneh2.html"
         }
-      ]
+      ],
+      "size": 12572,
+      "sha256": "5d4b22a5ca303d19a47bcb849c045e55870990f5fe7139b16af4307db06b263f",
+      "archivePath": "migration\\atlas-vercel-20261205/blobs/7e03e9063b4fa461e1fdb3273be56604c302e594",
+      "archiveSource": "mesquita1991/observatorio-fiscal-brasil@397246402f3e3efb194677ddc0de7a9b1aa0a82b:site/mneh2.html"
     },
     {
       "uid": "4e9f97a34b75c284438341df9c1a7fa9b91f7804",
@@ -688,7 +774,11 @@
           "deployment": "dpl_2sBqeDUMu3wewBTjUSpmUmQ4d4D9",
           "path": "src/mneh3-v3.0.0.csv"
         }
-      ]
+      ],
+      "size": 42508,
+      "sha256": "0ea74c20cde296e9231546b31c9e7d32587d11823b025b9eb2977efe4787e6d7",
+      "archivePath": "migration\\atlas-vercel-20261205/blobs/4e9f97a34b75c284438341df9c1a7fa9b91f7804",
+      "archiveSource": "mesquita1991/observatorio-fiscal-brasil@397246402f3e3efb194677ddc0de7a9b1aa0a82b:site/mneh3-v3.0.0.csv"
     },
     {
       "uid": "66de4bd35e19256b240d6f99e5f33a8e766b4faf",
@@ -719,7 +809,11 @@
           "deployment": "dpl_2sBqeDUMu3wewBTjUSpmUmQ4d4D9",
           "path": "src/mneh3-v3.0.0.json"
         }
-      ]
+      ],
+      "size": 107793,
+      "sha256": "6d46dfb2a6c1c253989d337b2d1240b75dee85167021d071b21c8c39d833fc15",
+      "archivePath": "migration\\atlas-vercel-20261205/blobs/66de4bd35e19256b240d6f99e5f33a8e766b4faf",
+      "archiveSource": "mesquita1991/observatorio-fiscal-brasil@397246402f3e3efb194677ddc0de7a9b1aa0a82b:site/mneh3-v3.0.0.json"
     },
     {
       "uid": "abe8098f39176825d41f2db024349e3474a3f88d",
@@ -746,7 +840,11 @@
           "deployment": "dpl_6NFQsYeQS8xQ7cxVLYiJj45Zwc68",
           "path": "src/mneh3-v3.1.0.csv"
         }
-      ]
+      ],
+      "size": 48259,
+      "sha256": "b1f16be672a4fc1664c2a8a6dfd6271437f0a23e57eb45b1a18b10bc0f9aead0",
+      "archivePath": "migration\\atlas-vercel-20261205/blobs/abe8098f39176825d41f2db024349e3474a3f88d",
+      "archiveSource": "mesquita1991/observatorio-fiscal-brasil@397246402f3e3efb194677ddc0de7a9b1aa0a82b:site/mneh3-v3.1.0.csv"
     },
     {
       "uid": "b99a61a12f52ee7b624d7f1a8f1821ca0ff877be",
@@ -773,7 +871,11 @@
           "deployment": "dpl_6NFQsYeQS8xQ7cxVLYiJj45Zwc68",
           "path": "src/mneh3-v3.1.0.json"
         }
-      ]
+      ],
+      "size": 203003,
+      "sha256": "e863233b4c3fe4c2b7741bd782e5fa51ab68b587333a3583e781ddc89d890bef",
+      "archivePath": "migration\\atlas-vercel-20261205/blobs/b99a61a12f52ee7b624d7f1a8f1821ca0ff877be",
+      "archiveSource": "mesquita1991/observatorio-fiscal-brasil@397246402f3e3efb194677ddc0de7a9b1aa0a82b:site/mneh3-v3.1.0.json"
     },
     {
       "uid": "9cf32185f867cfbf2e692263db50811150bb32b4",
@@ -796,7 +898,11 @@
           "deployment": "dpl_FjyJxfSHiK2XRuvs6zRd6J2xnZ8e",
           "path": "src/mneh3-v3.2.0.csv"
         }
-      ]
+      ],
+      "size": 46829,
+      "sha256": "045b896cd4f306e8142226fdfaf3f7eea10d280605a1a821fe56f35802db3e4a",
+      "archivePath": "migration\\atlas-vercel-20261205/blobs/9cf32185f867cfbf2e692263db50811150bb32b4",
+      "archiveSource": "mesquita1991/observatorio-fiscal-brasil@397246402f3e3efb194677ddc0de7a9b1aa0a82b:site/mneh3-v3.2.0.csv"
     },
     {
       "uid": "913b93d30e8036633acb592cf58afefaca7771b7",
@@ -819,7 +925,11 @@
           "deployment": "dpl_FjyJxfSHiK2XRuvs6zRd6J2xnZ8e",
           "path": "src/mneh3-v3.2.0.json"
         }
-      ]
+      ],
+      "size": 212160,
+      "sha256": "4f691cf4c36d5e6d6f4060b108a1bd0f7365dffbd8976ee7e17ab890416bd488",
+      "archivePath": "migration\\atlas-vercel-20261205/blobs/913b93d30e8036633acb592cf58afefaca7771b7",
+      "archiveSource": "mesquita1991/observatorio-fiscal-brasil@397246402f3e3efb194677ddc0de7a9b1aa0a82b:site/mneh3-v3.2.0.json"
     },
     {
       "uid": "ed02bdd195d50e0a1d84dc159fe03c755b3f71f5",
@@ -838,7 +948,11 @@
           "deployment": "dpl_7hSrBm9c2E339ieBftMbxV2YMcJL",
           "path": "src/mneh3-v3.3.0.csv"
         }
-      ]
+      ],
+      "size": 35656,
+      "sha256": "469620a547aeba5564062719f85d3d346b1a7d02e44c7f4bb9f4d4dd2b048db5",
+      "archivePath": "migration\\atlas-vercel-20261205/blobs/ed02bdd195d50e0a1d84dc159fe03c755b3f71f5",
+      "archiveSource": "mesquita1991/observatorio-fiscal-brasil@397246402f3e3efb194677ddc0de7a9b1aa0a82b:site/mneh3-v3.3.0.csv"
     },
     {
       "uid": "3fde337cddb85e9ba794079d42655558a7cb179c",
@@ -857,7 +971,11 @@
           "deployment": "dpl_7hSrBm9c2E339ieBftMbxV2YMcJL",
           "path": "src/mneh3-v3.3.0.json"
         }
-      ]
+      ],
+      "size": 108825,
+      "sha256": "9994fd45018da75a9dd9b95a45ef8c05b2d92709e73f6953c943233f65458aad",
+      "archivePath": "migration\\atlas-vercel-20261205/blobs/3fde337cddb85e9ba794079d42655558a7cb179c",
+      "archiveSource": "mesquita1991/observatorio-fiscal-brasil@397246402f3e3efb194677ddc0de7a9b1aa0a82b:site/mneh3-v3.3.0.json"
     },
     {
       "uid": "8216128611f8b98d1a8e41e650d1bcc3da968423",
@@ -884,7 +1002,11 @@
           "deployment": "dpl_6NFQsYeQS8xQ7cxVLYiJj45Zwc68",
           "path": "src/mneh3.html"
         }
-      ]
+      ],
+      "size": 7040,
+      "sha256": "cb3d5aa01aa72e46fb411e6521425c022fa67c1980001880c00162235b1e8a3e",
+      "archivePath": "migration\\atlas-vercel-20261205/blobs/8216128611f8b98d1a8e41e650d1bcc3da968423",
+      "archiveSource": "mesquita1991/observatorio-fiscal-brasil@397246402f3e3efb194677ddc0de7a9b1aa0a82b:site/mneh3.html"
     },
     {
       "uid": "f31943ca6257703bccd24237e020a9f544bf53dc",
@@ -907,7 +1029,11 @@
           "deployment": "dpl_FjyJxfSHiK2XRuvs6zRd6J2xnZ8e",
           "path": "src/mneh31.html"
         }
-      ]
+      ],
+      "size": 6834,
+      "sha256": "fc328c6e6db552f10c25aa4fd77cfb54cd8354187f01c3087a6b29bc56b7666d",
+      "archivePath": "migration\\atlas-vercel-20261205/blobs/f31943ca6257703bccd24237e020a9f544bf53dc",
+      "archiveSource": "mesquita1991/observatorio-fiscal-brasil@397246402f3e3efb194677ddc0de7a9b1aa0a82b:site/mneh31.html"
     },
     {
       "uid": "57d2f851e7c252f10092b1cd4fc3511ab1a094ac",
@@ -926,7 +1052,11 @@
           "deployment": "dpl_7hSrBm9c2E339ieBftMbxV2YMcJL",
           "path": "src/mneh32.html"
         }
-      ]
+      ],
+      "size": 7334,
+      "sha256": "e620aeaf6cd1e73c66af1318101d46a6053c3fa694027ccc56b52502674d4384",
+      "archivePath": "migration\\atlas-vercel-20261205/blobs/57d2f851e7c252f10092b1cd4fc3511ab1a094ac",
+      "archiveSource": "mesquita1991/observatorio-fiscal-brasil@397246402f3e3efb194677ddc0de7a9b1aa0a82b:site/mneh32.html"
     },
     {
       "uid": "09be917ab36e84f607e182673109c53145c254b0",
@@ -945,7 +1075,11 @@
           "deployment": "dpl_7hSrBm9c2E339ieBftMbxV2YMcJL",
           "path": "src/mneh33.html"
         }
-      ]
+      ],
+      "size": 6266,
+      "sha256": "97e793197efb87bbf5e93708a844e9e43c112b1f45c10510e43bb41dc3a8068f",
+      "archivePath": "migration\\atlas-vercel-20261205/blobs/09be917ab36e84f607e182673109c53145c254b0",
+      "archiveSource": "mesquita1991/observatorio-fiscal-brasil@397246402f3e3efb194677ddc0de7a9b1aa0a82b:site/mneh33.html"
     },
     {
       "uid": "7b587f984564e8d731575f1d1a13343895ae0d83",
@@ -1090,7 +1224,10 @@
           "deployment": "dpl_G36sySDfgiiNxNAn6XZ4coG28CCi",
           "path": "src/index.html"
         }
-      ]
+      ],
+      "size": 117716,
+      "sha256": "0bc6c4154d34108053c853a3c395a821cf81c6d6930c8fbae815eb1a5c06d2ec",
+      "archivePath": "migration\\atlas-vercel-20261205/blobs/3e54e7092114dd1f32a981af428c5fd4a272f92e"
     }
   ]
 }

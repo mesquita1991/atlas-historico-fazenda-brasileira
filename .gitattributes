@@ -1,0 +1,2 @@
+migration/atlas-vercel-20261205/blobs/* -text
+migration/atlas-vercel-20261205/restorations/** -text
