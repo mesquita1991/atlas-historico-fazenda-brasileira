@@ -77,7 +77,10 @@
   "limitations": [
     "Ten original UIDs remain missing.",
     "No full browser, functions, and dependency validation of all 12 deployments is complete.",
-    "Vercel environment variables and localStorage data are not included; retirement remains prohibited."
+    "Vercel environment variables and localStorage data are not included; retirement remains prohibited.",
+    "Operations audit 2026-12-05: environment-variable metadata access returned HTTP 403; values were not read and no alternate access path was attempted.",
+    "Public root checks: Vercel and Cloudflare responses matched by SHA-256; GitHub Pages differed. Vercel and Cloudflare /mneh.css and /mneh.js returned HTML, so MNEH asset delivery and functional parity remain unverified.",
+    "No audit of browser localStorage or complete domain, redirect, and external service dependencies has been completed."
   ],
   "files": [
     {
@@ -1268,5 +1271,70 @@
       "note": "favicon request returned 404; not required by application",
       "result": "smoke checks passed"
     }
-  ]
+  ],
+  "operationsAudit": {
+    "checkedAt": "2026-12-05",
+    "scope": "Vercel project prj_cwc4513xPzp8ypaG0wW8UaNXinSx, team team_kSmWsvNDdb4aaJ4Eg9TidIkQ",
+    "projectState": "Latest production deployment dpl_AnFtQLSg9xUG7TLVCPsryocLMd9w READY",
+    "projectAliases": [
+      "atlas-historico-fazenda-brasileira.vercel.app",
+      "atlas-historico-fazenda-brasileira-social-academy.vercel.app"
+    ],
+    "listedProjectDomains": [
+      {
+        "name": "atlas-historico-fazenda-brasileira.vercel.app",
+        "verified": true
+      }
+    ],
+    "routes": {
+      "count": 0
+    },
+    "environmentVariables": {
+      "metadataRead": "blocked",
+      "httpStatus": 403,
+      "valuesRead": false,
+      "action": "No alternate access path attempted"
+    },
+    "publicHttp": [
+      {
+        "url": "https://atlas-historico-fazenda-brasileira.vercel.app/",
+        "status": 200,
+        "bytes": 117930,
+        "sha256": "888c162e816dbb0b46e05b466894c1b0821b679587bce6154129b11802dd6caf"
+      },
+      {
+        "url": "https://atlas-historico-fazenda-brasileira.pages.dev/",
+        "status": 200,
+        "bytes": 117930,
+        "sha256": "888c162e816dbb0b46e05b466894c1b0821b679587bce6154129b11802dd6caf"
+      },
+      {
+        "url": "https://mesquita1991.github.io/atlas-historico-fazenda-brasileira/",
+        "status": 200,
+        "bytes": 792195,
+        "sha256": "484de4e743d75b6bf2088e7d0f77a0dfef852dce4c67778ebe4643e1067b86d7"
+      }
+    ],
+    "assetProbe": [
+      {
+        "path": "/mneh.css",
+        "vercelStatus": 200,
+        "vercelContentType": "text/html; charset=utf-8",
+        "vercelSha256": "888c162e816dbb0b46e05b466894c1b0821b679587bce6154129b11802dd6caf",
+        "cloudflareStatus": 200,
+        "cloudflareContentType": "text/html; charset=utf-8",
+        "cloudflareSha256": "888c162e816dbb0b46e05b466894c1b0821b679587bce6154129b11802dd6caf"
+      },
+      {
+        "path": "/mneh.js",
+        "vercelStatus": 200,
+        "vercelContentType": "text/html; charset=utf-8",
+        "vercelSha256": "888c162e816dbb0b46e05b466894c1b0821b679587bce6154129b11802dd6caf",
+        "cloudflareStatus": 200,
+        "cloudflareContentType": "text/html; charset=utf-8",
+        "cloudflareSha256": "888c162e816dbb0b46e05b466894c1b0821b679587bce6154129b11802dd6caf"
+      }
+    ],
+    "interpretation": "Vercel and Cloudflare root response bytes match in this check; GitHub Pages differs. MNEH CSS and JS URL probes on both Vercel and Cloudflare returned HTML matching the root, so service parity is not established."
+  }
 }
