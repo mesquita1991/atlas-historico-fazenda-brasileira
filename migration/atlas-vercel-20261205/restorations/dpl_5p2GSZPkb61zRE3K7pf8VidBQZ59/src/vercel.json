@@ -1,0 +1,14 @@
+{
+  "redirects": [
+    {
+      "source": "/",
+      "destination": "https://atlas-historico-fazenda-brasileira.pages.dev/",
+      "permanent": false
+    },
+    {
+      "source": "/:path+",
+      "destination": "https://atlas-historico-fazenda-brasileira.pages.dev/:path",
+      "permanent": false
+    }
+  ]
+}

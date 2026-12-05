@@ -1229,5 +1229,44 @@
       "sha256": "0bc6c4154d34108053c853a3c395a821cf81c6d6930c8fbae815eb1a5c06d2ec",
       "archivePath": "migration\\atlas-vercel-20261205/blobs/3e54e7092114dd1f32a981af428c5fd4a272f92e"
     }
+  ],
+  "independentRestorations": [
+    {
+      "deployment": "dpl_AnFtQLSg9xUG7TLVCPsryocLMd9w",
+      "files": 8,
+      "sha1": "pass"
+    },
+    {
+      "deployment": "dpl_2BLoiQacnqwwqaeNuP6ceXfef2ct",
+      "files": 8,
+      "sha1": "pass"
+    },
+    {
+      "deployment": "dpl_5p2GSZPkb61zRE3K7pf8VidBQZ59",
+      "files": 2,
+      "sha1": "pass"
+    },
+    {
+      "deployment": "dpl_7hSrBm9c2E339ieBftMbxV2YMcJL",
+      "files": 22,
+      "sha1": "pass"
+    },
+    {
+      "deployment": "dpl_G36sySDfgiiNxNAn6XZ4coG28CCi",
+      "files": 6,
+      "sha1": "pass"
+    }
+  ],
+  "functionalChecks": [
+    {
+      "deployment": "dpl_AnFtQLSg9xUG7TLVCPsryocLMd9w",
+      "environment": "local static HTTP server, isolated restoration directory",
+      "page": "HTTP 200; 191 chronology records rendered",
+      "css": "HTTP 200",
+      "javascript": "HTTP 200; MNEH rendered 24 observations (2001–2024)",
+      "interaction": "search for Guido Mantega returned 2 records",
+      "note": "favicon request returned 404; not required by application",
+      "result": "smoke checks passed"
+    }
   ]
 }

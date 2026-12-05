@@ -1,0 +1,24 @@
+#mneh { border-top: 5px solid #155e63; }
+#mneh .mneh-intro { max-width: 82ch; }
+#mneh .mneh-warning { border-left: 4px solid #9c681b; background: #fff7e8; padding: 12px 16px; }
+#mneh .mneh-controls { display: grid; grid-template-columns: repeat(auto-fit,minmax(190px,1fr)); gap: 14px; margin: 18px 0; }
+#mneh label { display: grid; gap: 6px; font-weight: 650; }
+#mneh select, #mneh input[type=number] { width: 100%; min-height: 42px; padding: 8px 10px; color: var(--ink); background: #fff; border: 1px solid #9aa9a6; border-radius: 5px; font: inherit; }
+#mneh input[type=range] { width: 100%; accent-color: #155e63; }
+#mneh .mneh-actions { display:flex; flex-wrap:wrap; gap:10px; margin: 14px 0 22px; }
+#mneh button { border: 0; border-radius: 5px; padding: 10px 14px; background: #155e63; color:#fff; font: inherit; font-weight: 650; cursor:pointer; }
+#mneh button.secondary { background:#e5eeec; color:#173b3c; border:1px solid #a8bdb8; }
+#mneh button:focus-visible, #mneh select:focus-visible, #mneh input:focus-visible, #mneh a:focus-visible { outline:3px solid #bc7a24; outline-offset:2px; }
+#mneh .mneh-kpis { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:12px; margin:16px 0; }
+#mneh .mneh-kpi { background:#fff; border:1px solid var(--line); border-radius:6px; padding:12px 14px; }
+#mneh .mneh-kpi strong { display:block; font-size:1.25rem; }
+#mneh .mneh-table-wrap { overflow:auto; margin:12px 0 22px; }
+#mneh table { width:100%; border-collapse:collapse; background:#fff; }
+#mneh th,#mneh td { padding:9px 10px; border-bottom:1px solid var(--line); text-align:left; vertical-align:top; }
+#mneh th { background:#edf2ef; }
+#mneh td.num { text-align:right; font-variant-numeric:tabular-nums; }
+#mneh .mneh-chart { width:100%; min-height:260px; background:#fff; border:1px solid var(--line); border-radius:6px; }
+#mneh .mneh-weights { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:14px; }
+#mneh .mneh-note { color:var(--muted); font-size:.95rem; }
+#mneh .mneh-status { min-height:1.5em; color:#24504f; }
+@media (max-width:600px) { #mneh th,#mneh td { padding:8px 7px; } #mneh .mneh-actions button { flex:1 1 100%; } }
